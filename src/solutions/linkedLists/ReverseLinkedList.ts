@@ -1,0 +1,40 @@
+import { ListNode } from '../../dataStructures/LinkedList';
+
+/**
+ * Problem: Reverse Linked List (LeetCode #206)
+ *
+ * Given the head of a singly linked list, reverse the list, and return the reversed list.
+ *
+ * Time Complexity: O(n)
+ * Space Complexity: O(1)
+ */
+export function reverseList(head: ListNode | null): ListNode | null {
+  let prev: ListNode | null = null;
+  let current = head;
+
+  while (current !== null) {
+    const nextTemp = current.next;
+    current.next = prev;
+    prev = current;
+    current = nextTemp;
+  }
+
+  return prev;
+}
+
+/**
+ * Recursive approach
+ * Time Complexity: O(n)
+ * Space Complexity: O(n) - due to recursion stack
+ */
+export function reverseListRecursive(head: ListNode | null): ListNode | null {
+  if (head === null || head.next === null) {
+    return head;
+  }
+
+  const newHead = reverseListRecursive(head.next);
+  head.next.next = head;
+  head.next = null;
+
+  return newHead;
+}
