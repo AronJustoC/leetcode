@@ -1,6 +1,7 @@
 # 1.6.18. Remove Element
 
 **Sección:** Arrays  
+**LeetCode:** [#27](https://leetcode.com/problems/remove-element/)  
 **Código:** [solution.ts](solution.ts)
 
 ## Enunciado
@@ -35,6 +36,10 @@ Restricciones:
   - 0 <= nums.length <= 100
   - 0 <= nums[i] <= 50
   - 0 <= val <= 100
+
+## Estructuras y funciones usadas
+
+Ninguna. Solo tipos nativos.
 
 ## Enfoque
 

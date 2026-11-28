@@ -1,6 +1,7 @@
 # 1.3.13. Unique Binary Search Trees
 
 **Sección:** Trees  
+**LeetCode:** [#96](https://leetcode.com/problems/unique-binary-search-trees/)  
 **Código:** [solution.ts](solution.ts)
 
 ## Enunciado
@@ -22,6 +23,10 @@ Ejemplo 2:
 
 Restricciones:
   - 1 <= n <= 19
+
+## Estructuras y funciones usadas
+
+Ninguna. Solo tipos nativos.
 
 ## Enfoque
 

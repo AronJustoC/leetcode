@@ -1,6 +1,7 @@
 # 1.9.17. Power of Three
 
 **Sección:** Maths  
+**LeetCode:** [#326](https://leetcode.com/problems/power-of-three/)  
 **Código:** [solution.ts](solution.ts)
 
 ## Enunciado
@@ -32,6 +33,10 @@ Restricciones:
   -2^31 <= n <= 2^31 - 1
 
 Follow-up: ¿Puedes resolverlo sin bucles ni recursión?
+
+## Estructuras y funciones usadas
+
+Ninguna. Solo tipos nativos.
 
 ## Enfoque
 

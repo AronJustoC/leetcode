@@ -1,6 +1,7 @@
 # 1.2.3. Delete Node in a Linked List
 
 **Sección:** Linked List  
+**LeetCode:** [#237](https://leetcode.com/problems/delete-node-in-a-linked-list/)  
 **Código:** [solution.ts](solution.ts)
 
 ## Enunciado
@@ -39,6 +40,23 @@ Restricciones:
   - -1000 <= Node.val <= 1000
   - El valor de cada nodo es único.
   - El nodo a eliminar está en la lista y no es el nodo cola.
+
+## Estructuras y funciones usadas
+
+- `ListNode`: [../../src/dataStructures/LinkedList.ts](../../src/dataStructures/LinkedList.ts)
+
+```ts
+export class ListNode {
+  val: number;
+  next: ListNode | null;
+
+  constructor(val: number = 0, next: ListNode | null = null) {
+    this.val = val;
+    this.next = next;
+  }
+}
+```
+
 
 ## Enfoque
 

@@ -1,6 +1,7 @@
 # 1.6.9. Plus One
 
 **Sección:** Arrays  
+**LeetCode:** [#66](https://leetcode.com/problems/plus-one/)  
 **Código:** [solution.ts](solution.ts)
 
 ## Enunciado
@@ -37,6 +38,10 @@ Restricciones:
   - 1 <= digits.length <= 100
   - 0 <= digits[i] <= 9
   - digits no contiene ceros a la izquierda.
+
+## Estructuras y funciones usadas
+
+Ninguna. Solo tipos nativos.
 
 ## Enfoque
 

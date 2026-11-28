@@ -1,6 +1,7 @@
 # 1.3.15. Path Sum
 
 **Sección:** Trees  
+**LeetCode:** [#112](https://leetcode.com/problems/path-sum/)  
 **Código:** [solution.ts](solution.ts)
 
 ## Enunciado
@@ -34,6 +35,25 @@ Restricciones:
   - El número de nodos está en el rango [0, 5000].
   - -1000 <= Node.val <= 1000
   - -1000 <= targetSum <= 1000
+
+## Estructuras y funciones usadas
+
+- `TreeNode`: [../../src/dataStructures/TreeNode.ts](../../src/dataStructures/TreeNode.ts)
+
+```ts
+export class TreeNode {
+  val: number;
+  left: TreeNode | null;
+  right: TreeNode | null;
+
+  constructor(val: number = 0, left: TreeNode | null = null, right: TreeNode | null = null) {
+    this.val = val;
+    this.left = left;
+    this.right = right;
+  }
+}
+```
+
 
 ## Enfoque
 

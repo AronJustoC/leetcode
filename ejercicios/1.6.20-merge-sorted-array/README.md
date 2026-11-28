@@ -1,6 +1,7 @@
 # 1.6.20. Merge Sorted Array
 
 **Sección:** Arrays  
+**LeetCode:** [#88](https://leetcode.com/problems/merge-sorted-array/)  
 **Código:** [solution.ts](solution.ts)
 
 ## Enunciado
@@ -45,6 +46,10 @@ Restricciones:
   - -10^9 <= nums1[i], nums2[j] <= 10^9
 
 Follow-up: ¿Puedes idear un algoritmo que se ejecute en tiempo O(m + n)?
+
+## Estructuras y funciones usadas
+
+Ninguna. Solo tipos nativos.
 
 ## Enfoque
 

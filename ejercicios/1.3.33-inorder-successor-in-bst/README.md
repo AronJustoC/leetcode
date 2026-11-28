@@ -1,6 +1,7 @@
 # 1.3.33. Inorder Successor in BST
 
 **Sección:** Trees  
+**LeetCode:** [#285](https://leetcode.com/problems/inorder-successor-in-bst/)  
 **Código:** [solution.ts](solution.ts)
 
 ## Enunciado
@@ -29,6 +30,25 @@ Restricciones:
   - El número de nodos está en el rango [1, 10^4].
   - -10^5 <= Node.val <= 10^5
   - Todos los Node.val son únicos.
+
+## Estructuras y funciones usadas
+
+- `TreeNode`: [../../src/dataStructures/TreeNode.ts](../../src/dataStructures/TreeNode.ts)
+
+```ts
+export class TreeNode {
+  val: number;
+  left: TreeNode | null;
+  right: TreeNode | null;
+
+  constructor(val: number = 0, left: TreeNode | null = null, right: TreeNode | null = null) {
+    this.val = val;
+    this.left = left;
+    this.right = right;
+  }
+}
+```
+
 
 ## Enfoque
 

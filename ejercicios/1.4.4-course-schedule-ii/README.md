@@ -1,6 +1,7 @@
 # 1.4.4. Course Schedule II
 
 **Sección:** Graphs  
+**LeetCode:** [#210](https://leetcode.com/problems/course-schedule-ii/)  
 **Código:** [solution.ts](solution.ts)
 
 ## Enunciado
@@ -39,6 +40,10 @@ Restricciones:
   - 0 <= ai, bi < numCourses
   - ai != bi
   - Todos los pares [ai, bi] son distintos.
+
+## Estructuras y funciones usadas
+
+Ninguna. Solo tipos nativos.
 
 ## Enfoque
 

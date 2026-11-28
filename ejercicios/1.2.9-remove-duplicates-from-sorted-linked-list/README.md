@@ -1,6 +1,7 @@
 # 1.2.9. Remove Duplicates from Sorted Linked List
 
 **Sección:** Linked List  
+**LeetCode:** [#83](https://leetcode.com/problems/remove-duplicates-from-sorted-linked-list/)  
 **Código:** [solution.ts](solution.ts)
 
 ## Enunciado
@@ -23,6 +24,23 @@ Restricciones:
   - El número de nodos está en el rango [0, 300].
   - -100 <= Node.val <= 100
   - Se garantiza que la lista está ordenada en orden ascendente.
+
+## Estructuras y funciones usadas
+
+- `ListNode`: [../../src/dataStructures/LinkedList.ts](../../src/dataStructures/LinkedList.ts)
+
+```ts
+export class ListNode {
+  val: number;
+  next: ListNode | null;
+
+  constructor(val: number = 0, next: ListNode | null = null) {
+    this.val = val;
+    this.next = next;
+  }
+}
+```
+
 
 ## Enfoque
 

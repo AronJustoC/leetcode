@@ -1,6 +1,7 @@
 # 1.3.6. Closest BST Value
 
 **Sección:** Trees  
+**LeetCode:** [#270](https://leetcode.com/problems/closest-binary-search-tree-value/)  
 **Código:** [solution.ts](solution.ts)
 
 ## Enunciado
@@ -24,6 +25,25 @@ Restricciones:
   - El número de nodos está en el rango [1, 10^4].
   - 0 <= Node.val <= 10^9
   - -10^9 <= target <= 10^9
+
+## Estructuras y funciones usadas
+
+- `TreeNode`: [../../src/dataStructures/TreeNode.ts](../../src/dataStructures/TreeNode.ts)
+
+```ts
+export class TreeNode {
+  val: number;
+  left: TreeNode | null;
+  right: TreeNode | null;
+
+  constructor(val: number = 0, left: TreeNode | null = null, right: TreeNode | null = null) {
+    this.val = val;
+    this.left = left;
+    this.right = right;
+  }
+}
+```
+
 
 ## Enfoque
 

@@ -1,6 +1,7 @@
 # 1.6.7. 3Sum
 
 **Sección:** Arrays  
+**LeetCode:** [#15](https://leetcode.com/problems/3sum/)  
 **Código:** [solution.ts](solution.ts)
 
 ## Enunciado
@@ -37,6 +38,10 @@ Ejemplo 3:
 Restricciones:
   - 3 <= nums.length <= 3000
   - -10^5 <= nums[i] <= 10^5
+
+## Estructuras y funciones usadas
+
+Ninguna. Solo tipos nativos.
 
 ## Enfoque
 

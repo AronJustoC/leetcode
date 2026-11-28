@@ -1,6 +1,7 @@
 # 1.2.7. Palindrome Linked List
 
 **Sección:** Linked List  
+**LeetCode:** [#234](https://leetcode.com/problems/palindrome-linked-list/)  
 **Código:** [solution.ts](solution.ts)
 
 ## Enunciado
@@ -24,6 +25,23 @@ Restricciones:
   - 0 <= Node.val <= 9
 
 Follow-up: ¿Puedes hacerlo en tiempo O(n) y espacio O(1)?
+
+## Estructuras y funciones usadas
+
+- `ListNode`: [../../src/dataStructures/LinkedList.ts](../../src/dataStructures/LinkedList.ts)
+
+```ts
+export class ListNode {
+  val: number;
+  next: ListNode | null;
+
+  constructor(val: number = 0, next: ListNode | null = null) {
+    this.val = val;
+    this.next = next;
+  }
+}
+```
+
 
 ## Enfoque
 

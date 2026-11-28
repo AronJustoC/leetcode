@@ -1,6 +1,7 @@
 # 1.9.14. Multiply Strings
 
 **Sección:** Maths  
+**LeetCode:** [#43](https://leetcode.com/problems/multiply-strings/)  
 **Código:** [solution.ts](solution.ts)
 
 ## Enunciado
@@ -27,6 +28,10 @@ Restricciones:
   1 <= num1.length, num2.length <= 200
   num1 y num2 consisten solo de dígitos.
   Ni num1 ni num2 contienen ceros a la izquierda, excepto el propio número 0.
+
+## Estructuras y funciones usadas
+
+Ninguna. Solo tipos nativos.
 
 ## Enfoque
 

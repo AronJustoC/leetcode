@@ -1,6 +1,7 @@
 # 1.7.6. Reverse String
 
 **Sección:** Strings  
+**LeetCode:** [#344](https://leetcode.com/problems/reverse-string/)  
 **Código:** [solution.ts](solution.ts)
 
 ## Enunciado
@@ -24,6 +25,10 @@ Ejemplo 2:
 Restricciones:
   - 1 <= s.length <= 10^5
   - s[i] es un carácter ASCII imprimible.
+
+## Estructuras y funciones usadas
+
+Ninguna. Solo tipos nativos.
 
 ## Enfoque
 

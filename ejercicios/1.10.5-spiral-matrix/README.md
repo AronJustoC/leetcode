@@ -1,6 +1,7 @@
 # 1.10.5. Spiral Matrix
 
 **Sección:** Matrix  
+**LeetCode:** [#54](https://leetcode.com/problems/spiral-matrix/)  
 **Código:** [solution.ts](solution.ts)
 
 ## Enunciado
@@ -24,6 +25,10 @@ Restricciones:
   n == matrix[i].length
   1 <= m, n <= 10
   -100 <= matrix[i][j] <= 100
+
+## Estructuras y funciones usadas
+
+Ninguna. Solo tipos nativos.
 
 ## Enfoque
 

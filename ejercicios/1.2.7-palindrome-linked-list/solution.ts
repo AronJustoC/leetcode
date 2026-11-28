@@ -1,7 +1,18 @@
+// ListNode: ../../src/dataStructures/LinkedList.ts
+// export class ListNode {
+//   val: number;
+//   next: ListNode | null;
+//
+//   constructor(val: number = 0, next: ListNode | null = null) {
+//     this.val = val;
+//     this.next = next;
+//   }
+// }
 import { ListNode } from '../../src/dataStructures/LinkedList';
 
 /**
  * 234. Palindrome Linked List
+ * LeetCode: https://leetcode.com/problems/palindrome-linked-list/
  * Dificultad: Fácil
  *
  * Dada la cabeza `head` de una lista enlazada simple, devuelve `true` si es un palíndromo

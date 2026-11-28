@@ -1,7 +1,20 @@
+// TreeNode: ../../src/dataStructures/TreeNode.ts
+// export class TreeNode {
+//   val: number;
+//   left: TreeNode | null;
+//   right: TreeNode | null;
+//
+//   constructor(val: number = 0, left: TreeNode | null = null, right: TreeNode | null = null) {
+//     this.val = val;
+//     this.left = left;
+//     this.right = right;
+//   }
+// }
 import { TreeNode } from '../../src/dataStructures/TreeNode';
 
 /**
  * 110. Balanced Binary Tree
+ * LeetCode: https://leetcode.com/problems/balanced-binary-tree/
  * Dificultad: Fácil
  *
  * Dado un árbol binario, determina si está balanceado en altura.

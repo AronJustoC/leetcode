@@ -1,7 +1,18 @@
+// ListNode: ../../src/dataStructures/LinkedList.ts
+// export class ListNode {
+//   val: number;
+//   next: ListNode | null;
+//
+//   constructor(val: number = 0, next: ListNode | null = null) {
+//     this.val = val;
+//     this.next = next;
+//   }
+// }
 import { ListNode } from '../../src/dataStructures/LinkedList';
 
 /**
  * 24. Swap Nodes in Pairs
+ * LeetCode: https://leetcode.com/problems/swap-nodes-in-pairs/
  * Dificultad: Media
  *
  * Dada una lista enlazada, intercambia cada dos nodos adyacentes y devuelve su cabeza.

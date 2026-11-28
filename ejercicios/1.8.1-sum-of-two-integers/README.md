@@ -1,6 +1,7 @@
 # 1.8.1. Sum of Two Integers
 
 **Sección:** Bit Manipulation  
+**LeetCode:** [#371](https://leetcode.com/problems/sum-of-two-integers/)  
 **Código:** [solution.ts](solution.ts)
 
 ## Enunciado
@@ -21,6 +22,10 @@ Ejemplo 2:
 
 Restricciones:
   - -1000 <= a, b <= 1000
+
+## Estructuras y funciones usadas
+
+Ninguna. Solo tipos nativos.
 
 ## Enfoque
 

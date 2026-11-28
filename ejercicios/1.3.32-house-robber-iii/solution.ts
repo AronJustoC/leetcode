@@ -1,7 +1,20 @@
+// TreeNode: ../../src/dataStructures/TreeNode.ts
+// export class TreeNode {
+//   val: number;
+//   left: TreeNode | null;
+//   right: TreeNode | null;
+//
+//   constructor(val: number = 0, left: TreeNode | null = null, right: TreeNode | null = null) {
+//     this.val = val;
+//     this.left = left;
+//     this.right = right;
+//   }
+// }
 import { TreeNode } from '../../src/dataStructures/TreeNode';
 
 /**
  * 337. House Robber III
+ * LeetCode: https://leetcode.com/problems/house-robber-iii/
  * Dificultad: Media
  *
  * El ladrón ha encontrado un nuevo lugar para robar. Solo hay una entrada a

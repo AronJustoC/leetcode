@@ -1,6 +1,7 @@
 # 1.9.6. Fraction to Recurring Decimal
 
 **Sección:** Maths  
+**LeetCode:** [#166](https://leetcode.com/problems/fraction-to-recurring-decimal/)  
 **Código:** [solution.ts](solution.ts)
 
 ## Enunciado
@@ -31,6 +32,10 @@ Ejemplo 3:
 Restricciones:
   -2^31 <= numerator, denominator <= 2^31 - 1
   denominator != 0
+
+## Estructuras y funciones usadas
+
+Ninguna. Solo tipos nativos.
 
 ## Enfoque
 

@@ -1,6 +1,7 @@
 # 1.3.34. Binary Tree Longest Consecutive Sequence
 
 **Sección:** Trees  
+**LeetCode:** [#298](https://leetcode.com/problems/binary-tree-longest-consecutive-sequence/)  
 **Código:** [solution.ts](solution.ts)
 
 ## Enunciado
@@ -30,6 +31,25 @@ Ejemplo 2:
 Restricciones:
   - El número de nodos está en el rango [1, 3 * 10^4].
   - -3 * 10^4 <= Node.val <= 3 * 10^4
+
+## Estructuras y funciones usadas
+
+- `TreeNode`: [../../src/dataStructures/TreeNode.ts](../../src/dataStructures/TreeNode.ts)
+
+```ts
+export class TreeNode {
+  val: number;
+  left: TreeNode | null;
+  right: TreeNode | null;
+
+  constructor(val: number = 0, left: TreeNode | null = null, right: TreeNode | null = null) {
+    this.val = val;
+    this.left = left;
+    this.right = right;
+  }
+}
+```
+
 
 ## Enfoque
 

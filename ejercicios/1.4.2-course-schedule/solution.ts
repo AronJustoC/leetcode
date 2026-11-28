@@ -1,5 +1,6 @@
 /**
  * 207. Course Schedule
+ * LeetCode: https://leetcode.com/problems/course-schedule/
  * Dificultad: Media
  *
  * Debes tomar un total de `numCourses` cursos, etiquetados de `0` a `numCourses - 1`.

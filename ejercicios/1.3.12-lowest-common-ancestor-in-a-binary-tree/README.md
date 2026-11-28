@@ -1,6 +1,7 @@
 # 1.3.12. Lowest Common Ancestor in a Binary Tree
 
 **Sección:** Trees  
+**LeetCode:** [#236](https://leetcode.com/problems/lowest-common-ancestor-of-a-binary-tree/)  
 **Código:** [solution.ts](solution.ts)
 
 ## Enunciado
@@ -36,6 +37,25 @@ Restricciones:
   - Todos los Node.val son únicos.
   - p != q
   - p y q existen en el árbol.
+
+## Estructuras y funciones usadas
+
+- `TreeNode`: [../../src/dataStructures/TreeNode.ts](../../src/dataStructures/TreeNode.ts)
+
+```ts
+export class TreeNode {
+  val: number;
+  left: TreeNode | null;
+  right: TreeNode | null;
+
+  constructor(val: number = 0, left: TreeNode | null = null, right: TreeNode | null = null) {
+    this.val = val;
+    this.left = left;
+    this.right = right;
+  }
+}
+```
+
 
 ## Enfoque
 

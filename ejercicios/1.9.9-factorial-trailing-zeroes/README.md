@@ -1,6 +1,7 @@
 # 1.9.9. Factorial Trailing Zeroes
 
 **Sección:** Maths  
+**LeetCode:** [#172](https://leetcode.com/problems/factorial-trailing-zeroes/)  
 **Código:** [solution.ts](solution.ts)
 
 ## Enunciado
@@ -31,6 +32,10 @@ Restricciones:
   0 <= n <= 10^4
 
 Follow-up: ¿Puedes escribir una solución que funcione en complejidad de tiempo logarítmica?
+
+## Estructuras y funciones usadas
+
+Ninguna. Solo tipos nativos.
 
 ## Enfoque
 

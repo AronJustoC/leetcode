@@ -1,6 +1,7 @@
 # 1.9.18. Integer Break
 
 **Sección:** Maths  
+**LeetCode:** [#343](https://leetcode.com/problems/integer-break/)  
 **Código:** [solution.ts](solution.ts)
 
 ## Enunciado
@@ -26,6 +27,10 @@ Ejemplo 2:
 
 Restricciones:
   2 <= n <= 58
+
+## Estructuras y funciones usadas
+
+Ninguna. Solo tipos nativos.
 
 ## Enfoque
 

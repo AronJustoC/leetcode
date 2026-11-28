@@ -1,5 +1,6 @@
 /**
  * 96. Unique Binary Search Trees
+ * LeetCode: https://leetcode.com/problems/unique-binary-search-trees/
  * Dificultad: Media
  *
  * Dado un entero `n`, devuelve el número de BSTs (árboles binarios de búsqueda)

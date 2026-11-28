@@ -1,6 +1,7 @@
 # 1.6.29. Pascal's Triangle
 
 **Sección:** Arrays  
+**LeetCode:** [#118](https://leetcode.com/problems/pascals-triangle/)  
 **Código:** [solution.ts](solution.ts)
 
 ## Enunciado
@@ -24,6 +25,10 @@ Ejemplo 2:
 
 Restricciones:
   - 1 <= numRows <= 30
+
+## Estructuras y funciones usadas
+
+Ninguna. Solo tipos nativos.
 
 ## Enfoque
 

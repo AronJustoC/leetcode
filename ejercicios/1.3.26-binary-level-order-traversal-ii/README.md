@@ -1,6 +1,7 @@
 # 1.3.26. Binary Level Order Traversal II
 
 **Sección:** Trees  
+**LeetCode:** [#107](https://leetcode.com/problems/binary-tree-level-order-traversal-ii/)  
 **Código:** [solution.ts](solution.ts)
 
 ## Enunciado
@@ -27,6 +28,25 @@ Ejemplo 3:
 Restricciones:
   - El número de nodos está en el rango [0, 2000].
   - -1000 <= Node.val <= 1000
+
+## Estructuras y funciones usadas
+
+- `TreeNode`: [../../src/dataStructures/TreeNode.ts](../../src/dataStructures/TreeNode.ts)
+
+```ts
+export class TreeNode {
+  val: number;
+  left: TreeNode | null;
+  right: TreeNode | null;
+
+  constructor(val: number = 0, left: TreeNode | null = null, right: TreeNode | null = null) {
+    this.val = val;
+    this.left = left;
+    this.right = right;
+  }
+}
+```
+
 
 ## Enfoque
 

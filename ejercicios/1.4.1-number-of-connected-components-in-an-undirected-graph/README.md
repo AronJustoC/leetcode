@@ -1,6 +1,7 @@
 # 1.4.1. Number of Connected Components in an Undirected Graph
 
 **Sección:** Graphs  
+**LeetCode:** [#323](https://leetcode.com/problems/number-of-connected-components-in-an-undirected-graph/)  
 **Código:** [solution.ts](solution.ts)
 
 ## Enunciado
@@ -30,6 +31,10 @@ Restricciones:
   - 0 <= ai <= bi < n
   - ai != bi
   - No hay aristas repetidas.
+
+## Estructuras y funciones usadas
+
+Ninguna. Solo tipos nativos.
 
 ## Enfoque
 

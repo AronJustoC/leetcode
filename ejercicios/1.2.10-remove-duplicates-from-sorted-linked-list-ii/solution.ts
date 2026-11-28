@@ -1,7 +1,18 @@
+// ListNode: ../../src/dataStructures/LinkedList.ts
+// export class ListNode {
+//   val: number;
+//   next: ListNode | null;
+//
+//   constructor(val: number = 0, next: ListNode | null = null) {
+//     this.val = val;
+//     this.next = next;
+//   }
+// }
 import { ListNode } from '../../src/dataStructures/LinkedList';
 
 /**
  * 82. Remove Duplicates from Sorted List II
+ * LeetCode: https://leetcode.com/problems/remove-duplicates-from-sorted-linked-list-ii/
  * Dificultad: Media
  *
  * Dada la cabeza `head` de una lista enlazada ordenada, elimina todos los nodos que tengan

@@ -1,6 +1,7 @@
 # 1.9.8. Excel Sheet Column Title
 
 **Sección:** Maths  
+**LeetCode:** [#168](https://leetcode.com/problems/excel-sheet-column-title/)  
 **Código:** [solution.ts](solution.ts)
 
 ## Enunciado
@@ -36,6 +37,10 @@ Ejemplo 3:
 
 Restricciones:
   1 <= columnNumber <= 2^31 - 1
+
+## Estructuras y funciones usadas
+
+Ninguna. Solo tipos nativos.
 
 ## Enfoque
 

@@ -1,5 +1,6 @@
 /**
  * 261. Graph Valid Tree
+ * LeetCode: https://leetcode.com/problems/graph-valid-tree/
  * Dificultad: Media
  *
  * Tienes un grafo de `n` nodos etiquetados de `0` a `n - 1`. Se te da el entero `n`

@@ -1,6 +1,7 @@
 # 1.6.30. Pascal's Triangle II
 
 **Sección:** Arrays  
+**LeetCode:** [#119](https://leetcode.com/problems/pascals-triangle-ii/)  
 **Código:** [solution.ts](solution.ts)
 
 ## Enunciado
@@ -31,6 +32,10 @@ Restricciones:
 
 Follow-up: ¿Podrías optimizar tu algoritmo para usar solo O(rowIndex) de
 espacio extra?
+
+## Estructuras y funciones usadas
+
+Ninguna. Solo tipos nativos.
 
 ## Enfoque
 

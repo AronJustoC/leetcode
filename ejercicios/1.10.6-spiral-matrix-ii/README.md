@@ -1,6 +1,7 @@
 # 1.10.6. Spiral Matrix II
 
 **Sección:** Matrix  
+**LeetCode:** [#59](https://leetcode.com/problems/spiral-matrix-ii/)  
 **Código:** [solution.ts](solution.ts)
 
 ## Enunciado
@@ -22,6 +23,10 @@ Ejemplo 2:
 
 Restricciones:
   1 <= n <= 20
+
+## Estructuras y funciones usadas
+
+Ninguna. Solo tipos nativos.
 
 ## Enfoque
 

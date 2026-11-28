@@ -1,6 +1,7 @@
 # 1.10.3. Search a 2D Matrix
 
 **Sección:** Matrix  
+**LeetCode:** [#74](https://leetcode.com/problems/search-a-2d-matrix/)  
 **Código:** [solution.ts](solution.ts)
 
 ## Enunciado
@@ -30,6 +31,10 @@ Restricciones:
   n == matrix[i].length
   1 <= m, n <= 100
   -10^4 <= matrix[i][j], target <= 10^4
+
+## Estructuras y funciones usadas
+
+Ninguna. Solo tipos nativos.
 
 ## Enfoque
 

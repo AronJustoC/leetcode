@@ -1,6 +1,7 @@
 # 1.9.4. Subsets
 
 **Sección:** Maths  
+**LeetCode:** [#78](https://leetcode.com/problems/subsets/)  
 **Código:** [solution.ts](solution.ts)
 
 ## Enunciado
@@ -26,6 +27,10 @@ Restricciones:
   1 <= nums.length <= 10
   -10 <= nums[i] <= 10
   Todos los números de nums son únicos.
+
+## Estructuras y funciones usadas
+
+Ninguna. Solo tipos nativos.
 
 ## Enfoque
 

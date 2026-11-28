@@ -1,5 +1,6 @@
 /**
  * 313. Super Ugly Number
+ * LeetCode: https://leetcode.com/problems/super-ugly-number/
  *
  * Dificultad: Medium
  *

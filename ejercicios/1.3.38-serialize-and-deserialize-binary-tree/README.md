@@ -1,6 +1,7 @@
 # 1.3.38. Serialize and Deserialize Binary Tree
 
 **Sección:** Trees  
+**LeetCode:** [#297](https://leetcode.com/problems/serialize-and-deserialize-binary-tree/)  
 **Código:** [solution.ts](solution.ts)
 
 ## Enunciado
@@ -38,6 +39,25 @@ Uso:
   const ser = new Codec();
   const deser = new Codec();
   const ans = deser.deserialize(ser.serialize(root));
+
+## Estructuras y funciones usadas
+
+- `TreeNode`: [../../src/dataStructures/TreeNode.ts](../../src/dataStructures/TreeNode.ts)
+
+```ts
+export class TreeNode {
+  val: number;
+  left: TreeNode | null;
+  right: TreeNode | null;
+
+  constructor(val: number = 0, left: TreeNode | null = null, right: TreeNode | null = null) {
+    this.val = val;
+    this.left = left;
+    this.right = right;
+  }
+}
+```
+
 
 ## Enfoque
 

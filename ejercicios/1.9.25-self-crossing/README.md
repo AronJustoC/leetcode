@@ -1,6 +1,7 @@
 # 1.9.25. Self Crossing
 
 **Sección:** Maths  
+**LeetCode:** [#335](https://leetcode.com/problems/self-crossing/)  
 **Código:** [solution.ts](solution.ts)
 
 ## Enunciado
@@ -36,6 +37,10 @@ Ejemplo 3:
 Restricciones:
   1 <= distance.length <= 10^5
   1 <= distance[i] <= 10^5
+
+## Estructuras y funciones usadas
+
+Ninguna. Solo tipos nativos.
 
 ## Enfoque
 

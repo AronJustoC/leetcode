@@ -1,6 +1,7 @@
 # 1.3.20. Convert Sorted Array to Binary Search Tree
 
 **Sección:** Trees  
+**LeetCode:** [#108](https://leetcode.com/problems/convert-sorted-array-to-binary-search-tree/)  
 **Código:** [solution.ts](solution.ts)
 
 ## Enunciado
@@ -25,6 +26,25 @@ Restricciones:
   - 1 <= nums.length <= 10^4
   - -10^4 <= nums[i] <= 10^4
   - nums está ordenado en orden estrictamente creciente.
+
+## Estructuras y funciones usadas
+
+- `TreeNode`: [../../src/dataStructures/TreeNode.ts](../../src/dataStructures/TreeNode.ts)
+
+```ts
+export class TreeNode {
+  val: number;
+  left: TreeNode | null;
+  right: TreeNode | null;
+
+  constructor(val: number = 0, left: TreeNode | null = null, right: TreeNode | null = null) {
+    this.val = val;
+    this.left = left;
+    this.right = right;
+  }
+}
+```
+
 
 ## Enfoque
 

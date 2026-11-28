@@ -1,6 +1,7 @@
 # 1.6.4. Rotate Array
 
 **Sección:** Arrays  
+**LeetCode:** [#189](https://leetcode.com/problems/rotate-array/)  
 **Código:** [solution.ts](solution.ts)
 
 ## Enunciado
@@ -35,6 +36,10 @@ Follow-up:
   - Intenta encontrar tantas soluciones como puedas. Hay al menos tres formas
     diferentes de resolver este problema.
   - ¿Puedes hacerlo in-place con O(1) de espacio extra?
+
+## Estructuras y funciones usadas
+
+Ninguna. Solo tipos nativos.
 
 ## Enfoque
 

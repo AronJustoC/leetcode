@@ -1,6 +1,7 @@
 # 1.3.32. House Robber III
 
 **Sección:** Trees  
+**LeetCode:** [#337](https://leetcode.com/problems/house-robber-iii/)  
 **Código:** [solution.ts](solution.ts)
 
 ## Enunciado
@@ -32,6 +33,25 @@ Ejemplo 2:
 Restricciones:
   - El número de nodos está en el rango [1, 10^4].
   - 0 <= Node.val <= 10^4
+
+## Estructuras y funciones usadas
+
+- `TreeNode`: [../../src/dataStructures/TreeNode.ts](../../src/dataStructures/TreeNode.ts)
+
+```ts
+export class TreeNode {
+  val: number;
+  left: TreeNode | null;
+  right: TreeNode | null;
+
+  constructor(val: number = 0, left: TreeNode | null = null, right: TreeNode | null = null) {
+    this.val = val;
+    this.left = left;
+    this.right = right;
+  }
+}
+```
+
 
 ## Enfoque
 

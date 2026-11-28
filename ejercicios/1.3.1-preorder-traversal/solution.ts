@@ -1,7 +1,20 @@
+// TreeNode: ../../src/dataStructures/TreeNode.ts
+// export class TreeNode {
+//   val: number;
+//   left: TreeNode | null;
+//   right: TreeNode | null;
+//
+//   constructor(val: number = 0, left: TreeNode | null = null, right: TreeNode | null = null) {
+//     this.val = val;
+//     this.left = left;
+//     this.right = right;
+//   }
+// }
 import { TreeNode } from '../../src/dataStructures/TreeNode';
 
 /**
  * 144. Binary Tree Preorder Traversal
+ * LeetCode: https://leetcode.com/problems/binary-tree-preorder-traversal/
  * Dificultad: Fácil
  *
  * Dada la raíz `root` de un árbol binario, devuelve el recorrido en preorden

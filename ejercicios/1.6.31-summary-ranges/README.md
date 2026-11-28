@@ -1,6 +1,7 @@
 # 1.6.31. Summary Ranges
 
 **Sección:** Arrays  
+**LeetCode:** [#228](https://leetcode.com/problems/summary-ranges/)  
 **Código:** [solution.ts](solution.ts)
 
 ## Enunciado
@@ -43,6 +44,10 @@ Restricciones:
   - -2^31 <= nums[i] <= 2^31 - 1
   - Todos los valores de nums son únicos.
   - nums está ordenado en orden ascendente.
+
+## Estructuras y funciones usadas
+
+Ninguna. Solo tipos nativos.
 
 ## Enfoque
 

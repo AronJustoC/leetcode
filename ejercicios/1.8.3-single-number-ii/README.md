@@ -1,6 +1,7 @@
 # 1.8.3. Single Number II
 
 **Sección:** Bit Manipulation  
+**LeetCode:** [#137](https://leetcode.com/problems/single-number-ii/)  
 **Código:** [solution.ts](solution.ts)
 
 ## Enunciado
@@ -27,6 +28,10 @@ Restricciones:
   - 1 <= nums.length <= 3 * 10^4
   - -2^31 <= nums[i] <= 2^31 - 1
   - Cada elemento de nums aparece exactamente tres veces excepto uno, que aparece una vez.
+
+## Estructuras y funciones usadas
+
+Ninguna. Solo tipos nativos.
 
 ## Enfoque
 

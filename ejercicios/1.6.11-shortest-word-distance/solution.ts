@@ -1,5 +1,6 @@
 /**
  * 243. Shortest Word Distance
+ * LeetCode: https://leetcode.com/problems/shortest-word-distance/
  * Dificultad: Easy
  *
  * Dado un arreglo de cadenas `wordsDict` y dos cadenas diferentes que ya existen

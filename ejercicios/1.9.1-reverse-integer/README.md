@@ -1,6 +1,7 @@
 # 1.9.1. Reverse Integer
 
 **Sección:** Maths  
+**LeetCode:** [#7](https://leetcode.com/problems/reverse-integer/)  
 **Código:** [solution.ts](solution.ts)
 
 ## Enunciado
@@ -29,6 +30,10 @@ Ejemplo 3:
 
 Restricciones:
   -2^31 <= x <= 2^31 - 1
+
+## Estructuras y funciones usadas
+
+Ninguna. Solo tipos nativos.
 
 ## Enfoque
 

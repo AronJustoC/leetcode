@@ -1,6 +1,7 @@
 # 1.6.1. 2 Sum II - Input Array Is Sorted
 
 **Sección:** Arrays  
+**LeetCode:** [#167](https://leetcode.com/problems/two-sum-ii-input-array-is-sorted/)  
 **Código:** [solution.ts](solution.ts)
 
 ## Enunciado
@@ -38,6 +39,10 @@ Restricciones:
   - numbers está ordenado en orden no decreciente.
   - -1000 <= target <= 1000
   - Los tests se generan de forma que existe exactamente una solución.
+
+## Estructuras y funciones usadas
+
+Ninguna. Solo tipos nativos.
 
 ## Enfoque
 

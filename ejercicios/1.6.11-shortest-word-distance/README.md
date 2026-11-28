@@ -1,6 +1,7 @@
 # 1.6.11. Shortest Word Distance
 
 **Sección:** Arrays  
+**LeetCode:** [#243](https://leetcode.com/problems/shortest-word-distance/)  
 **Código:** [solution.ts](solution.ts)
 
 ## Enunciado
@@ -28,6 +29,10 @@ Restricciones:
   - wordsDict[i] consiste en letras minúsculas del inglés.
   - word1 y word2 están en wordsDict.
   - word1 != word2
+
+## Estructuras y funciones usadas
+
+Ninguna. Solo tipos nativos.
 
 ## Enfoque
 

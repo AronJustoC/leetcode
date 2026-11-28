@@ -1,6 +1,7 @@
 # 1.10.2. Set Matrix Zeroes
 
 **Sección:** Matrix  
+**LeetCode:** [#73](https://leetcode.com/problems/set-matrix-zeroes/)  
 **Código:** [solution.ts](solution.ts)
 
 ## Enunciado
@@ -32,6 +33,10 @@ Follow-up:
   - Una solución directa usando O(mn) de espacio probablemente sea una mala idea.
   - Una mejora simple usa O(m + n) de espacio, pero sigue sin ser la mejor solución.
   - ¿Puedes idear una solución con espacio constante?
+
+## Estructuras y funciones usadas
+
+Ninguna. Solo tipos nativos.
 
 ## Enfoque
 

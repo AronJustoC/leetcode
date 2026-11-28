@@ -1,7 +1,18 @@
+// ListNode: ../../src/dataStructures/LinkedList.ts
+// export class ListNode {
+//   val: number;
+//   next: ListNode | null;
+//
+//   constructor(val: number = 0, next: ListNode | null = null) {
+//     this.val = val;
+//     this.next = next;
+//   }
+// }
 import { ListNode } from '../../src/dataStructures/LinkedList';
 
 /**
  * 21. Merge Two Sorted Lists
+ * LeetCode: https://leetcode.com/problems/merge-two-sorted-lists/
  * Dificultad: Fácil
  *
  * Se te dan las cabezas de dos listas enlazadas ordenadas `list1` y `list2`.

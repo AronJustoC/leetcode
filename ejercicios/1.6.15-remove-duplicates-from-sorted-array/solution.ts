@@ -1,5 +1,6 @@
 /**
  * 26. Remove Duplicates from Sorted Array
+ * LeetCode: https://leetcode.com/problems/remove-duplicates-from-sorted-array/
  * Dificultad: Easy
  *
  * Dado un arreglo de enteros `nums` ordenado en orden no decreciente, elimina los

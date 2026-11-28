@@ -1,7 +1,18 @@
+// ListNode: ../../src/dataStructures/LinkedList.ts
+// export class ListNode {
+//   val: number;
+//   next: ListNode | null;
+//
+//   constructor(val: number = 0, next: ListNode | null = null) {
+//     this.val = val;
+//     this.next = next;
+//   }
+// }
 import { ListNode } from '../../src/dataStructures/LinkedList';
 
 /**
  * 23. Merge k Sorted Lists
+ * LeetCode: https://leetcode.com/problems/merge-k-sorted-linked-lists/
  * Dificultad: Difícil
  *
  * Se te da un arreglo de `k` listas enlazadas `lists`, cada una ordenada en orden ascendente.

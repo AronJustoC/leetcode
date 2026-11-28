@@ -1,6 +1,7 @@
 # 1.9.24. Find K Pairs with Smallest Sums
 
 **Sección:** Maths  
+**LeetCode:** [#373](https://leetcode.com/problems/find-k-pairs-with-smallest-sums/)  
 **Código:** [solution.ts](solution.ts)
 
 ## Enunciado
@@ -35,6 +36,10 @@ Restricciones:
   nums1 y nums2 están ordenados de forma no decreciente.
   1 <= k <= 10^4
   k <= nums1.length * nums2.length
+
+## Estructuras y funciones usadas
+
+Ninguna. Solo tipos nativos.
 
 ## Enfoque
 

@@ -1,5 +1,6 @@
 /**
  * 323. Number of Connected Components in an Undirected Graph
+ * LeetCode: https://leetcode.com/problems/number-of-connected-components-in-an-undirected-graph/
  * Dificultad: Media
  *
  * Tienes un grafo de `n` nodos etiquetados de `0` a `n - 1`. Se te da el entero `n`

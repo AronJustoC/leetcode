@@ -1,5 +1,6 @@
 /**
  * 364. Nested List Weight Sum II
+ * LeetCode: https://leetcode.com/problems/nested-list-weight-sum-ii/
  * Dificultad: Medium
  *
  * Se te da una lista anidada de enteros `nestedList`. Cada elemento es o bien un
@@ -30,6 +31,43 @@
  *   - La profundidad máxima de cualquier entero es menor o igual a 50.
  *   - No hay listas vacías.
  */
+// NestedInteger: ../1.6.16-nested-list-weight-sum/solution.ts
+// export class NestedInteger {
+//   private value: number | null;
+//   private list: NestedInteger[];
+//
+//   constructor(value?: number) {
+//     this.value = value === undefined ? null : value;
+//     this.list = [];
+//   }
+//
+//   /** Devuelve true si este NestedInteger contiene un único entero. */
+//   isInteger(): boolean {
+//     return this.value !== null;
+//   }
+//
+//   /** Devuelve el entero si contiene un único entero; si no, null. */
+//   getInteger(): number | null {
+//     return this.value;
+//   }
+//
+//   /** Asigna un único entero a este NestedInteger. */
+//   setInteger(value: number): void {
+//     this.value = value;
+//     this.list = [];
+//   }
+//
+//   /** Agrega un elemento a la lista de este NestedInteger. */
+//   add(elem: NestedInteger): void {
+//     this.value = null;
+//     this.list.push(elem);
+//   }
+//
+//   /** Devuelve la lista anidada si contiene una lista; si no, un arreglo vacío. */
+//   getList(): NestedInteger[] {
+//     return this.list;
+//   }
+// }
 import { NestedInteger } from '../1.6.16-nested-list-weight-sum/solution';
 
 export function depthSumInverse(nestedList: NestedInteger[]): number {

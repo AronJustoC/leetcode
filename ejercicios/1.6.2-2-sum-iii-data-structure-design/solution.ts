@@ -1,5 +1,6 @@
 /**
  * 170. Two Sum III - Data structure design
+ * LeetCode: https://leetcode.com/problems/two-sum-iii-data-structure-design/
  * Dificultad: Easy
  *
  * Diseña una estructura de datos que acepte un flujo de enteros y verifique si

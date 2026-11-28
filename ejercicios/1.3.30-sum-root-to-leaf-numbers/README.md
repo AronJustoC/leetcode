@@ -1,6 +1,7 @@
 # 1.3.30. Sum Root to Leaf Numbers
 
 **Sección:** Trees  
+**LeetCode:** [#129](https://leetcode.com/problems/sum-root-to-leaf-numbers/)  
 **Código:** [solution.ts](solution.ts)
 
 ## Enunciado
@@ -33,6 +34,25 @@ Restricciones:
   - El número de nodos está en el rango [1, 1000].
   - 0 <= Node.val <= 9
   - La profundidad del árbol no excede 10.
+
+## Estructuras y funciones usadas
+
+- `TreeNode`: [../../src/dataStructures/TreeNode.ts](../../src/dataStructures/TreeNode.ts)
+
+```ts
+export class TreeNode {
+  val: number;
+  left: TreeNode | null;
+  right: TreeNode | null;
+
+  constructor(val: number = 0, left: TreeNode | null = null, right: TreeNode | null = null) {
+    this.val = val;
+    this.left = left;
+    this.right = right;
+  }
+}
+```
+
 
 ## Enfoque
 

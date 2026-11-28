@@ -1,6 +1,7 @@
 # 1.7.4. Valid Parentheses
 
 **Sección:** Strings  
+**LeetCode:** [#20](https://leetcode.com/problems/valid-parentheses/)  
 **Código:** [solution.ts](solution.ts)
 
 ## Enunciado
@@ -40,6 +41,10 @@ Ejemplo 5:
 Restricciones:
   - 1 <= s.length <= 10^4
   - s consiste solo en paréntesis '()[]{}'.
+
+## Estructuras y funciones usadas
+
+Ninguna. Solo tipos nativos.
 
 ## Enfoque
 

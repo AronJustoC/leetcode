@@ -1,6 +1,7 @@
 # 1.9.15. Max Points on a Line
 
 **Sección:** Maths  
+**LeetCode:** [#149](https://leetcode.com/problems/max-points-on-a-line/)  
 **Código:** [solution.ts](solution.ts)
 
 ## Enunciado
@@ -26,6 +27,10 @@ Restricciones:
   points[i].length == 2
   -10^4 <= xi, yi <= 10^4
   Todos los puntos son únicos.
+
+## Estructuras y funciones usadas
+
+Ninguna. Solo tipos nativos.
 
 ## Enfoque
 

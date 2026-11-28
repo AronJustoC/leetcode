@@ -1,6 +1,7 @@
 # 1.7.2. Valid Palindrome
 
 **Sección:** Strings  
+**LeetCode:** [#125](https://leetcode.com/problems/valid-palindrome/)  
 **Código:** [solution.ts](solution.ts)
 
 ## Enunciado
@@ -34,6 +35,10 @@ Ejemplo 3:
 Restricciones:
   - 1 <= s.length <= 2 * 10^5
   - s consiste solo en caracteres ASCII imprimibles.
+
+## Estructuras y funciones usadas
+
+Ninguna. Solo tipos nativos.
 
 ## Enfoque
 

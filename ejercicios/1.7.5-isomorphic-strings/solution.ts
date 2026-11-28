@@ -1,5 +1,6 @@
 /**
  * 205. Isomorphic Strings
+ * LeetCode: https://leetcode.com/problems/isomorphic-strings/
  * Dificultad: Fácil
  *
  * Dadas dos cadenas `s` y `t`, determina si son isomorfas.

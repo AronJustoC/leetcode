@@ -1,6 +1,7 @@
 # 1.6.14. Majority Element
 
 **Sección:** Arrays  
+**LeetCode:** [#169](https://leetcode.com/problems/majority-element/)  
 **Código:** [solution.ts](solution.ts)
 
 ## Enunciado
@@ -28,6 +29,10 @@ Restricciones:
   - La entrada se genera de forma que siempre existe un elemento mayoritario.
 
 Follow-up: ¿Podrías resolver el problema en tiempo lineal y espacio O(1)?
+
+## Estructuras y funciones usadas
+
+Ninguna. Solo tipos nativos.
 
 ## Enfoque
 

@@ -1,6 +1,7 @@
 # 1.6.3. Contains Duplicate
 
 **Sección:** Arrays  
+**LeetCode:** [#217](https://leetcode.com/problems/contains-duplicate/)  
 **Código:** [solution.ts](solution.ts)
 
 ## Enunciado
@@ -28,6 +29,10 @@ Ejemplo 3:
 Restricciones:
   - 1 <= nums.length <= 10^5
   - -10^9 <= nums[i] <= 10^9
+
+## Estructuras y funciones usadas
+
+Ninguna. Solo tipos nativos.
 
 ## Enfoque
 

@@ -1,5 +1,6 @@
 /**
  * 50. Pow(x, n)
+ * LeetCode: https://leetcode.com/problems/powx-n/
  *
  * Dificultad: Medium
  *

@@ -1,6 +1,7 @@
 # 1.6.2. 2 Sum III - Data structure design
 
 **Sección:** Arrays  
+**LeetCode:** [#170](https://leetcode.com/problems/two-sum-iii-data-structure-design/)  
 **Código:** [solution.ts](solution.ts)
 
 ## Enunciado
@@ -35,6 +36,10 @@ Restricciones:
   - -10^5 <= number <= 10^5
   - -2^31 <= value <= 2^31 - 1
   - Se harán como máximo 10^4 llamadas a add y find.
+
+## Estructuras y funciones usadas
+
+Ninguna. Solo tipos nativos.
 
 ## Enfoque
 

@@ -1,6 +1,7 @@
 # 1.10.4. Search a 2D Matrix II
 
 **Sección:** Matrix  
+**LeetCode:** [#240](https://leetcode.com/problems/search-a-2d-matrix-ii/)  
 **Código:** [solution.ts](solution.ts)
 
 ## Enunciado
@@ -30,6 +31,10 @@ Restricciones:
   Todos los enteros de cada fila están ordenados de forma ascendente.
   Todos los enteros de cada columna están ordenados de forma ascendente.
   -10^9 <= target <= 10^9
+
+## Estructuras y funciones usadas
+
+Ninguna. Solo tipos nativos.
 
 ## Enfoque
 

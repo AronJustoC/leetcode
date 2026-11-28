@@ -1,6 +1,7 @@
 # 1.6.32. Missing Number
 
 **Sección:** Arrays  
+**LeetCode:** [#268](https://leetcode.com/problems/missing-number/)  
 **Código:** [solution.ts](solution.ts)
 
 ## Enunciado
@@ -37,6 +38,10 @@ Restricciones:
 
 Follow-up: ¿Podrías implementar una solución usando solo O(1) de espacio extra y
 O(n) de tiempo de ejecución?
+
+## Estructuras y funciones usadas
+
+Ninguna. Solo tipos nativos.
 
 ## Enfoque
 

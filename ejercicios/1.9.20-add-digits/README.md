@@ -1,6 +1,7 @@
 # 1.9.20. Add Digits
 
 **Sección:** Maths  
+**LeetCode:** [#258](https://leetcode.com/problems/add-digits/)  
 **Código:** [solution.ts](solution.ts)
 
 ## Enunciado
@@ -28,6 +29,10 @@ Restricciones:
   0 <= num <= 2^31 - 1
 
 Follow-up: ¿Puedes hacerlo sin bucles ni recursión en tiempo O(1)?
+
+## Estructuras y funciones usadas
+
+Ninguna. Solo tipos nativos.
 
 ## Enfoque
 

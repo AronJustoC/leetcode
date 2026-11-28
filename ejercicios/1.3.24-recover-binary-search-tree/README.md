@@ -1,6 +1,7 @@
 # 1.3.24. Recover Binary Search Tree
 
 **Sección:** Trees  
+**LeetCode:** [#99](https://leetcode.com/problems/recover-binary-search-tree/)  
 **Código:** [solution.ts](solution.ts)
 
 ## Enunciado
@@ -32,6 +33,25 @@ Restricciones:
 
 Follow-up: Una solución con O(n) de espacio es bastante directa. ¿Puedes
 idear una solución con O(1) de espacio?
+
+## Estructuras y funciones usadas
+
+- `TreeNode`: [../../src/dataStructures/TreeNode.ts](../../src/dataStructures/TreeNode.ts)
+
+```ts
+export class TreeNode {
+  val: number;
+  left: TreeNode | null;
+  right: TreeNode | null;
+
+  constructor(val: number = 0, left: TreeNode | null = null, right: TreeNode | null = null) {
+    this.val = val;
+    this.left = left;
+    this.right = right;
+  }
+}
+```
+
 
 ## Enfoque
 

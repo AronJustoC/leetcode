@@ -1,6 +1,7 @@
 # 1.6.27. Best Time to Buy and Sell Stock II
 
 **Sección:** Arrays  
+**LeetCode:** [#122](https://leetcode.com/problems/best-time-to-buy-and-sell-stock-ii/)  
 **Código:** [solution.ts](solution.ts)
 
 ## Enunciado
@@ -39,6 +40,10 @@ Ejemplo 3:
 Restricciones:
   - 1 <= prices.length <= 3 * 10^4
   - 0 <= prices[i] <= 10^4
+
+## Estructuras y funciones usadas
+
+Ninguna. Solo tipos nativos.
 
 ## Enfoque
 

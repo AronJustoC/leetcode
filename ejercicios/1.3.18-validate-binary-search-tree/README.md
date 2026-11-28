@@ -1,6 +1,7 @@
 # 1.3.18. Validate Binary Search Tree
 
 **Sección:** Trees  
+**LeetCode:** [#98](https://leetcode.com/problems/validate-binary-search-tree/)  
 **Código:** [solution.ts](solution.ts)
 
 ## Enunciado
@@ -30,6 +31,25 @@ Ejemplo 2:
 Restricciones:
   - El número de nodos está en el rango [1, 10^4].
   - -2^31 <= Node.val <= 2^31 - 1
+
+## Estructuras y funciones usadas
+
+- `TreeNode`: [../../src/dataStructures/TreeNode.ts](../../src/dataStructures/TreeNode.ts)
+
+```ts
+export class TreeNode {
+  val: number;
+  left: TreeNode | null;
+  right: TreeNode | null;
+
+  constructor(val: number = 0, left: TreeNode | null = null, right: TreeNode | null = null) {
+    this.val = val;
+    this.left = left;
+    this.right = right;
+  }
+}
+```
+
 
 ## Enfoque
 

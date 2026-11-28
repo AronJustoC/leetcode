@@ -1,6 +1,7 @@
 # 1.9.11. Count Primes
 
 **Sección:** Maths  
+**LeetCode:** [#204](https://leetcode.com/problems/count-primes/)  
 **Código:** [solution.ts](solution.ts)
 
 ## Enunciado
@@ -26,6 +27,10 @@ Ejemplo 3:
 
 Restricciones:
   0 <= n <= 5 * 10^6
+
+## Estructuras y funciones usadas
+
+Ninguna. Solo tipos nativos.
 
 ## Enfoque
 

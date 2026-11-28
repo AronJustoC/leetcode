@@ -1,6 +1,7 @@
 # 1.6.23. Container With Most Water
 
 **Sección:** Arrays  
+**LeetCode:** [#11](https://leetcode.com/problems/container-with-most-water/)  
 **Código:** [solution.ts](solution.ts)
 
 ## Enunciado
@@ -34,6 +35,10 @@ Restricciones:
   - n == height.length
   - 2 <= n <= 10^5
   - 0 <= height[i] <= 10^4
+
+## Estructuras y funciones usadas
+
+Ninguna. Solo tipos nativos.
 
 ## Enfoque
 

@@ -1,6 +1,7 @@
 # 1.9.2. Palindrome Number
 
 **Sección:** Maths  
+**LeetCode:** [#9](https://leetcode.com/problems/palindrome-number/)  
 **Código:** [solution.ts](solution.ts)
 
 ## Enunciado
@@ -32,6 +33,10 @@ Restricciones:
   -2^31 <= x <= 2^31 - 1
 
 Follow-up: ¿Puedes resolverlo sin convertir el entero a string?
+
+## Estructuras y funciones usadas
+
+Ninguna. Solo tipos nativos.
 
 ## Enfoque
 

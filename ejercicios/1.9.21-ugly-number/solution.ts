@@ -1,5 +1,6 @@
 /**
  * 263. Ugly Number
+ * LeetCode: https://leetcode.com/problems/ugly-number/
  *
  * Dificultad: Easy
  *

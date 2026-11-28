@@ -1,6 +1,7 @@
 # 1.9.28. Nim Game
 
 **Sección:** Maths  
+**LeetCode:** [#292](https://leetcode.com/problems/nim-game/)  
 **Código:** [solution.ts](solution.ts)
 
 ## Enunciado
@@ -38,6 +39,10 @@ Ejemplo 3:
 
 Restricciones:
   1 <= n <= 2^31 - 1
+
+## Estructuras y funciones usadas
+
+Ninguna. Solo tipos nativos.
 
 ## Enfoque
 

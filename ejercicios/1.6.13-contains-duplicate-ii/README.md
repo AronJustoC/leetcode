@@ -1,6 +1,7 @@
 # 1.6.13. Contains Duplicate II
 
 **Sección:** Arrays  
+**LeetCode:** [#219](https://leetcode.com/problems/contains-duplicate-ii/)  
 **Código:** [solution.ts](solution.ts)
 
 ## Enunciado
@@ -28,6 +29,10 @@ Restricciones:
   - 1 <= nums.length <= 10^5
   - -10^9 <= nums[i] <= 10^9
   - 0 <= k <= 10^5
+
+## Estructuras y funciones usadas
+
+Ninguna. Solo tipos nativos.
 
 ## Enfoque
 

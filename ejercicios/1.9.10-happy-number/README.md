@@ -1,6 +1,7 @@
 # 1.9.10. Happy Number
 
 **Sección:** Maths  
+**LeetCode:** [#202](https://leetcode.com/problems/happy-number/)  
 **Código:** [solution.ts](solution.ts)
 
 ## Enunciado
@@ -35,6 +36,10 @@ Ejemplo 2:
 
 Restricciones:
   1 <= n <= 2^31 - 1
+
+## Estructuras y funciones usadas
+
+Ninguna. Solo tipos nativos.
 
 ## Enfoque
 

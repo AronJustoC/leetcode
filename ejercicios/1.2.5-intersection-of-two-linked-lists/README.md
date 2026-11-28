@@ -1,6 +1,7 @@
 # 1.2.5. Intersection of Two Linked Lists
 
 **Sección:** Linked List  
+**LeetCode:** [#160](https://leetcode.com/problems/intersection-of-two-linked-lists/)  
 **Código:** [solution.ts](solution.ts)
 
 ## Enunciado
@@ -40,6 +41,23 @@ Restricciones:
   - intersectVal es 0 si no hay intersección; si la hay, intersectVal == listA[skipA] == listB[skipB].
 
 Follow-up: ¿Puedes escribir una solución que corra en tiempo O(m + n) y use solo memoria O(1)?
+
+## Estructuras y funciones usadas
+
+- `ListNode`: [../../src/dataStructures/LinkedList.ts](../../src/dataStructures/LinkedList.ts)
+
+```ts
+export class ListNode {
+  val: number;
+  next: ListNode | null;
+
+  constructor(val: number = 0, next: ListNode | null = null) {
+    this.val = val;
+    this.next = next;
+  }
+}
+```
+
 
 ## Enfoque
 

@@ -1,6 +1,7 @@
 # 1.4.2. Course Schedule
 
 **Sección:** Graphs  
+**LeetCode:** [#207](https://leetcode.com/problems/course-schedule/)  
 **Código:** [solution.ts](solution.ts)
 
 ## Enunciado
@@ -34,6 +35,10 @@ Restricciones:
   - prerequisites[i].length == 2
   - 0 <= ai, bi < numCourses
   - Todos los pares prerequisites[i] son únicos.
+
+## Estructuras y funciones usadas
+
+Ninguna. Solo tipos nativos.
 
 ## Enfoque
 

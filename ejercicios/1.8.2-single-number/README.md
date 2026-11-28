@@ -1,6 +1,7 @@
 # 1.8.2. Single Number
 
 **Sección:** Bit Manipulation  
+**LeetCode:** [#136](https://leetcode.com/problems/single-number/)  
 **Código:** [solution.ts](solution.ts)
 
 ## Enunciado
@@ -30,6 +31,10 @@ Restricciones:
   - 1 <= nums.length <= 3 * 10^4
   - -3 * 10^4 <= nums[i] <= 3 * 10^4
   - Cada elemento aparece dos veces excepto uno, que aparece una sola vez.
+
+## Estructuras y funciones usadas
+
+Ninguna. Solo tipos nativos.
 
 ## Enfoque
 

@@ -1,6 +1,7 @@
 # 1.9.22. Ugly Number II
 
 **Sección:** Maths  
+**LeetCode:** [#264](https://leetcode.com/problems/ugly-number-ii/)  
 **Código:** [solution.ts](solution.ts)
 
 ## Enunciado
@@ -28,6 +29,10 @@ Ejemplo 2:
 
 Restricciones:
   1 <= n <= 1690
+
+## Estructuras y funciones usadas
+
+Ninguna. Solo tipos nativos.
 
 ## Enfoque
 

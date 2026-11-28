@@ -1,6 +1,7 @@
 # 1.6.25. Trapping Rain Water
 
 **Sección:** Arrays  
+**LeetCode:** [#42](https://leetcode.com/problems/trapping-rain-water/)  
 **Código:** [solution.ts](solution.ts)
 
 ## Enunciado
@@ -26,6 +27,10 @@ Restricciones:
   - n == height.length
   - 1 <= n <= 2 * 10^4
   - 0 <= height[i] <= 10^5
+
+## Estructuras y funciones usadas
+
+Ninguna. Solo tipos nativos.
 
 ## Enfoque
 

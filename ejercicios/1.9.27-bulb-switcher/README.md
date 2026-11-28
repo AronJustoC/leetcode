@@ -1,6 +1,7 @@
 # 1.9.27. Bulb Switcher
 
 **Sección:** Maths  
+**LeetCode:** [#319](https://leetcode.com/problems/bulb-switcher/)  
 **Código:** [solution.ts](solution.ts)
 
 ## Enunciado
@@ -38,6 +39,10 @@ Ejemplo 3:
 
 Restricciones:
   0 <= n <= 10^9
+
+## Estructuras y funciones usadas
+
+Ninguna. Solo tipos nativos.
 
 ## Enfoque
 

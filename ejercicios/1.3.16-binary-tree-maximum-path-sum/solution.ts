@@ -1,7 +1,20 @@
+// TreeNode: ../../src/dataStructures/TreeNode.ts
+// export class TreeNode {
+//   val: number;
+//   left: TreeNode | null;
+//   right: TreeNode | null;
+//
+//   constructor(val: number = 0, left: TreeNode | null = null, right: TreeNode | null = null) {
+//     this.val = val;
+//     this.left = left;
+//     this.right = right;
+//   }
+// }
 import { TreeNode } from '../../src/dataStructures/TreeNode';
 
 /**
  * 124. Binary Tree Maximum Path Sum
+ * LeetCode: https://leetcode.com/problems/binary-tree-maximum-path-sum/
  * Dificultad: Difícil
  *
  * Un camino en un árbol binario es una secuencia de nodos donde cada par de

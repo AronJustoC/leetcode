@@ -1,6 +1,7 @@
 # 1.2.11. Swap Nodes in Pairs
 
 **Sección:** Linked List  
+**LeetCode:** [#24](https://leetcode.com/problems/swap-nodes-in-pairs/)  
 **Código:** [solution.ts](solution.ts)
 
 ## Enunciado
@@ -31,6 +32,23 @@ Ejemplo 4:
 Restricciones:
   - El número de nodos está en el rango [0, 100].
   - 0 <= Node.val <= 100
+
+## Estructuras y funciones usadas
+
+- `ListNode`: [../../src/dataStructures/LinkedList.ts](../../src/dataStructures/LinkedList.ts)
+
+```ts
+export class ListNode {
+  val: number;
+  next: ListNode | null;
+
+  constructor(val: number = 0, next: ListNode | null = null) {
+    this.val = val;
+    this.next = next;
+  }
+}
+```
+
 
 ## Enfoque
 

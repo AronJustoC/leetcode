@@ -1,7 +1,18 @@
+// ListNode: ../../src/dataStructures/LinkedList.ts
+// export class ListNode {
+//   val: number;
+//   next: ListNode | null;
+//
+//   constructor(val: number = 0, next: ListNode | null = null) {
+//     this.val = val;
+//     this.next = next;
+//   }
+// }
 import { ListNode } from '../../src/dataStructures/LinkedList';
 
 /**
  * 203. Remove Linked List Elements
+ * LeetCode: https://leetcode.com/problems/remove-linked-list-elements/
  * Dificultad: Fácil
  *
  * Dada la cabeza `head` de una lista enlazada y un entero `val`, elimina todos los nodos

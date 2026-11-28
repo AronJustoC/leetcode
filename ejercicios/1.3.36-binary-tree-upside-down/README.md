@@ -1,6 +1,7 @@
 # 1.3.36. Binary Tree Upside Down
 
 **Sección:** Trees  
+**LeetCode:** [#156](https://leetcode.com/problems/binary-tree-upside-down/)  
 **Código:** [solution.ts](solution.ts)
 
 ## Enunciado
@@ -37,6 +38,25 @@ Restricciones:
   - 1 <= Node.val <= 10
   - Cada nodo derecho del árbol tiene un nodo hermano.
   - Cada nodo derecho del árbol no tiene hijos.
+
+## Estructuras y funciones usadas
+
+- `TreeNode`: [../../src/dataStructures/TreeNode.ts](../../src/dataStructures/TreeNode.ts)
+
+```ts
+export class TreeNode {
+  val: number;
+  left: TreeNode | null;
+  right: TreeNode | null;
+
+  constructor(val: number = 0, left: TreeNode | null = null, right: TreeNode | null = null) {
+    this.val = val;
+    this.left = left;
+    this.right = right;
+  }
+}
+```
+
 
 ## Enfoque
 

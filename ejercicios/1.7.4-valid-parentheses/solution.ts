@@ -1,5 +1,6 @@
 /**
  * 20. Valid Parentheses
+ * LeetCode: https://leetcode.com/problems/valid-parentheses/
  * Dificultad: Fácil
  *
  * Dada una cadena `s` que contiene solo los caracteres '(', ')', '{', '}', '[' y ']',

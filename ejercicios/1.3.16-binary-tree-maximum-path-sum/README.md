@@ -1,6 +1,7 @@
 # 1.3.16. Binary Tree Maximum Path Sum
 
 **Sección:** Trees  
+**LeetCode:** [#124](https://leetcode.com/problems/binary-tree-maximum-path-sum/)  
 **Código:** [solution.ts](solution.ts)
 
 ## Enunciado
@@ -31,6 +32,25 @@ Ejemplo 2:
 Restricciones:
   - El número de nodos está en el rango [1, 3 * 10^4].
   - -1000 <= Node.val <= 1000
+
+## Estructuras y funciones usadas
+
+- `TreeNode`: [../../src/dataStructures/TreeNode.ts](../../src/dataStructures/TreeNode.ts)
+
+```ts
+export class TreeNode {
+  val: number;
+  left: TreeNode | null;
+  right: TreeNode | null;
+
+  constructor(val: number = 0, left: TreeNode | null = null, right: TreeNode | null = null) {
+    this.val = val;
+    this.left = left;
+    this.right = right;
+  }
+}
+```
+
 
 ## Enfoque
 

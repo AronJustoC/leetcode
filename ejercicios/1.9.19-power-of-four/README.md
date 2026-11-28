@@ -1,6 +1,7 @@
 # 1.9.19. Power of Four
 
 **Sección:** Maths  
+**LeetCode:** [#342](https://leetcode.com/problems/power-of-four/)  
 **Código:** [solution.ts](solution.ts)
 
 ## Enunciado
@@ -29,6 +30,10 @@ Restricciones:
   -2^31 <= n <= 2^31 - 1
 
 Follow-up: ¿Puedes resolverlo sin bucles ni recursión?
+
+## Estructuras y funciones usadas
+
+Ninguna. Solo tipos nativos.
 
 ## Enfoque
 

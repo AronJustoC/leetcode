@@ -1,6 +1,7 @@
 # 1.9.5. Subsets II
 
 **Sección:** Maths  
+**LeetCode:** [#90](https://leetcode.com/problems/subsets-ii/)  
 **Código:** [solution.ts](solution.ts)
 
 ## Enunciado
@@ -25,6 +26,10 @@ Ejemplo 2:
 Restricciones:
   1 <= nums.length <= 10
   -10 <= nums[i] <= 10
+
+## Estructuras y funciones usadas
+
+Ninguna. Solo tipos nativos.
 
 ## Enfoque
 

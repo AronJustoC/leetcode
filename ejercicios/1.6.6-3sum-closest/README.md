@@ -1,6 +1,7 @@
 # 1.6.6. 3Sum Closest
 
 **Sección:** Arrays  
+**LeetCode:** [#16](https://leetcode.com/problems/3sum-closest/)  
 **Código:** [solution.ts](solution.ts)
 
 ## Enunciado
@@ -29,6 +30,10 @@ Restricciones:
   - 3 <= nums.length <= 500
   - -1000 <= nums[i] <= 1000
   - -10^4 <= target <= 10^4
+
+## Estructuras y funciones usadas
+
+Ninguna. Solo tipos nativos.
 
 ## Enfoque
 

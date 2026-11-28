@@ -1,6 +1,7 @@
 # 1.9.7. Excel Sheet Column Number
 
 **Sección:** Maths  
+**LeetCode:** [#171](https://leetcode.com/problems/excel-sheet-column-number/)  
 **Código:** [solution.ts](solution.ts)
 
 ## Enunciado
@@ -38,6 +39,10 @@ Restricciones:
   1 <= columnTitle.length <= 7
   columnTitle consiste solo de letras mayúsculas del alfabeto inglés.
   columnTitle está en el rango ["A", "FXSHRXW"].
+
+## Estructuras y funciones usadas
+
+Ninguna. Solo tipos nativos.
 
 ## Enfoque
 

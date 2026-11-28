@@ -1,6 +1,7 @@
 # 1.4.3. Graph Valid Tree
 
 **Sección:** Graphs  
+**LeetCode:** [#261](https://leetcode.com/problems/graph-valid-tree/)  
 **Código:** [solution.ts](solution.ts)
 
 ## Enunciado
@@ -33,6 +34,10 @@ Restricciones:
   - 0 <= ai, bi < n
   - ai != bi
   - No hay auto-bucles ni aristas repetidas.
+
+## Estructuras y funciones usadas
+
+Ninguna. Solo tipos nativos.
 
 ## Enfoque
 

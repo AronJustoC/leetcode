@@ -1,6 +1,7 @@
 # 1.6.22. Intersection of Two Arrays
 
 **Sección:** Arrays  
+**LeetCode:** [#349](https://leetcode.com/problems/intersection-of-two-arrays/)  
 **Código:** [solution.ts](solution.ts)
 
 ## Enunciado
@@ -24,6 +25,10 @@ Ejemplo 2:
 Restricciones:
   - 1 <= nums1.length, nums2.length <= 1000
   - 0 <= nums1[i], nums2[i] <= 1000
+
+## Estructuras y funciones usadas
+
+Ninguna. Solo tipos nativos.
 
 ## Enfoque
 

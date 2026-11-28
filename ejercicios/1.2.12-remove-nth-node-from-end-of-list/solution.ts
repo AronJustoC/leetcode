@@ -1,7 +1,18 @@
+// ListNode: ../../src/dataStructures/LinkedList.ts
+// export class ListNode {
+//   val: number;
+//   next: ListNode | null;
+//
+//   constructor(val: number = 0, next: ListNode | null = null) {
+//     this.val = val;
+//     this.next = next;
+//   }
+// }
 import { ListNode } from '../../src/dataStructures/LinkedList';
 
 /**
  * 19. Remove Nth Node From End of List
+ * LeetCode: https://leetcode.com/problems/remove-nth-node-from-end-of-list/
  * Dificultad: Media
  *
  * Dada la cabeza `head` de una lista enlazada, elimina el n-ésimo nodo contando desde el

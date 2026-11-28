@@ -1,6 +1,7 @@
 # 1.6.16. Nested List Weight Sum
 
 **Sección:** Arrays  
+**LeetCode:** [#339](https://leetcode.com/problems/nested-list-weight-sum/)  
 **Código:** [solution.ts](solution.ts)
 
 ## Enunciado
@@ -37,6 +38,10 @@ Restricciones:
   - 1 <= nestedList.length <= 50
   - Los valores de los enteros en la lista anidada están en el rango [-100, 100].
   - La profundidad máxima de cualquier entero es menor o igual a 50.
+
+## Estructuras y funciones usadas
+
+Ninguna. Solo tipos nativos.
 
 ## Enfoque
 

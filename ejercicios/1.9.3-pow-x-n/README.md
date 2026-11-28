@@ -1,6 +1,7 @@
 # 1.9.3. Pow(x,n)
 
 **Sección:** Maths  
+**LeetCode:** [#50](https://leetcode.com/problems/powx-n/)  
 **Código:** [solution.ts](solution.ts)
 
 ## Enunciado
@@ -30,6 +31,10 @@ Restricciones:
   n es un entero.
   O bien x no es cero, o bien n > 0.
   -10^4 <= x^n <= 10^4
+
+## Estructuras y funciones usadas
+
+Ninguna. Solo tipos nativos.
 
 ## Enfoque
 

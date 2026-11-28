@@ -1,6 +1,7 @@
 # 1.5.1. Merge K Sorted Linked Lists
 
 **Sección:** Heaps  
+**LeetCode:** [#23](https://leetcode.com/problems/merge-k-sorted-linked-lists/)  
 **Código:** [solution.ts](solution.ts)
 
 ## Enunciado
@@ -33,6 +34,23 @@ Restricciones:
   - -10^4 <= lists[i][j] <= 10^4
   - lists[i] está ordenada en orden ascendente.
   - La suma de lists[i].length no excede 10^4.
+
+## Estructuras y funciones usadas
+
+- `ListNode`: [../../src/dataStructures/LinkedList.ts](../../src/dataStructures/LinkedList.ts)
+
+```ts
+export class ListNode {
+  val: number;
+  next: ListNode | null;
+
+  constructor(val: number = 0, next: ListNode | null = null) {
+    this.val = val;
+    this.next = next;
+  }
+}
+```
+
 
 ## Enfoque
 

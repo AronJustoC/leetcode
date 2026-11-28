@@ -1,7 +1,20 @@
+// TreeNode: ../../src/dataStructures/TreeNode.ts
+// export class TreeNode {
+//   val: number;
+//   left: TreeNode | null;
+//   right: TreeNode | null;
+//
+//   constructor(val: number = 0, left: TreeNode | null = null, right: TreeNode | null = null) {
+//     this.val = val;
+//     this.left = left;
+//     this.right = right;
+//   }
+// }
 import { TreeNode } from '../../src/dataStructures/TreeNode';
 
 /**
  * 199. Binary Tree Right Side View
+ * LeetCode: https://leetcode.com/problems/binary-tree-right-side-view/
  * Dificultad: Media
  *
  * Dada la raíz `root` de un árbol binario, imagina que estás parado a su lado

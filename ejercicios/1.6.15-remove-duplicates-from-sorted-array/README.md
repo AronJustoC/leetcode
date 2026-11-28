@@ -1,6 +1,7 @@
 # 1.6.15. Remove Duplicates from Sorted Array
 
 **Sección:** Arrays  
+**LeetCode:** [#26](https://leetcode.com/problems/remove-duplicates-from-sorted-array/)  
 **Código:** [solution.ts](solution.ts)
 
 ## Enunciado
@@ -35,6 +36,10 @@ Restricciones:
   - 1 <= nums.length <= 3 * 10^4
   - -100 <= nums[i] <= 100
   - nums está ordenado en orden no decreciente.
+
+## Estructuras y funciones usadas
+
+Ninguna. Solo tipos nativos.
 
 ## Enfoque
 

@@ -1,6 +1,7 @@
 # 1.6.19. Intersection of Two Arrays II
 
 **Sección:** Arrays  
+**LeetCode:** [#350](https://leetcode.com/problems/intersection-of-two-arrays-ii/)  
 **Código:** [solution.ts](solution.ts)
 
 ## Enunciado
@@ -31,6 +32,10 @@ Follow-up:
     algoritmo es mejor?
   - ¿Qué pasa si los elementos de nums2 están almacenados en disco y la memoria es
     limitada de modo que no puedes cargar todos los elementos a la vez?
+
+## Estructuras y funciones usadas
+
+Ninguna. Solo tipos nativos.
 
 ## Enfoque
 

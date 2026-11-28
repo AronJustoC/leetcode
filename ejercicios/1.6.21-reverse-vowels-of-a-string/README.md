@@ -1,6 +1,7 @@
 # 1.6.21. Reverse Vowels of a String
 
 **Sección:** Arrays  
+**LeetCode:** [#345](https://leetcode.com/problems/reverse-vowels-of-a-string/)  
 **Código:** [solution.ts](solution.ts)
 
 ## Enunciado
@@ -26,6 +27,10 @@ Ejemplo 2:
 Restricciones:
   - 1 <= s.length <= 3 * 10^5
   - s consiste en caracteres ASCII imprimibles.
+
+## Estructuras y funciones usadas
+
+Ninguna. Solo tipos nativos.
 
 ## Enfoque
 

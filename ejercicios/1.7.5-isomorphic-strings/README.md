@@ -1,6 +1,7 @@
 # 1.7.5. Isomorphic Strings
 
 **Sección:** Strings  
+**LeetCode:** [#205](https://leetcode.com/problems/isomorphic-strings/)  
 **Código:** [solution.ts](solution.ts)
 
 ## Enunciado
@@ -35,6 +36,10 @@ Restricciones:
   - 1 <= s.length <= 5 * 10^4
   - t.length == s.length
   - s y t consisten en cualquier carácter ASCII válido.
+
+## Estructuras y funciones usadas
+
+Ninguna. Solo tipos nativos.
 
 ## Enfoque
 

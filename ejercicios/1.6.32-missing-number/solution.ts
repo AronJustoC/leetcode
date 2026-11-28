@@ -1,5 +1,6 @@
 /**
  * 268. Missing Number
+ * LeetCode: https://leetcode.com/problems/missing-number/
  * Dificultad: Easy
  *
  * Dado un arreglo `nums` que contiene `n` números distintos en el rango [0, n],

@@ -1,6 +1,7 @@
 # 1.6.5. 3Sum Smaller
 
 **Sección:** Arrays  
+**LeetCode:** [#259](https://leetcode.com/problems/3sum-smaller/)  
 **Código:** [solution.ts](solution.ts)
 
 ## Enunciado
@@ -34,6 +35,10 @@ Restricciones:
   - -100 <= target <= 100
 
 Follow-up: ¿Puedes resolverlo en O(n^2) de tiempo?
+
+## Estructuras y funciones usadas
+
+Ninguna. Solo tipos nativos.
 
 ## Enfoque
 

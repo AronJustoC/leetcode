@@ -1,5 +1,6 @@
 /**
  * 350. Intersection of Two Arrays II
+ * LeetCode: https://leetcode.com/problems/intersection-of-two-arrays-ii/
  * Dificultad: Easy
  *
  * Dados dos arreglos de enteros `nums1` y `nums2`, devuelve un arreglo con su

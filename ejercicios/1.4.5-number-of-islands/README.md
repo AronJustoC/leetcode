@@ -1,6 +1,7 @@
 # 1.4.5. Number of Islands
 
 **Sección:** Graphs  
+**LeetCode:** [#200](https://leetcode.com/problems/number-of-islands/)  
 **Código:** [solution.ts](solution.ts)
 
 ## Enunciado
@@ -38,6 +39,10 @@ Restricciones:
   - n == grid[i].length
   - 1 <= m, n <= 300
   - grid[i][j] es '0' o '1'.
+
+## Estructuras y funciones usadas
+
+Ninguna. Solo tipos nativos.
 
 ## Enfoque
 

@@ -1,6 +1,7 @@
 # 1.6.28. Find Minimum in Rotated Sorted Array
 
 **Sección:** Arrays  
+**LeetCode:** [#153](https://leetcode.com/problems/find-minimum-in-rotated-sorted-array/)  
 **Código:** [solution.ts](solution.ts)
 
 ## Enunciado
@@ -42,6 +43,10 @@ Restricciones:
   - -5000 <= nums[i] <= 5000
   - Todos los enteros de nums son únicos.
   - nums está ordenado y rotado entre 1 y n veces.
+
+## Estructuras y funciones usadas
+
+Ninguna. Solo tipos nativos.
 
 ## Enfoque
 

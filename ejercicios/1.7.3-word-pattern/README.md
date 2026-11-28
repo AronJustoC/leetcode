@@ -1,6 +1,7 @@
 # 1.7.3. Word Pattern
 
 **Sección:** Strings  
+**LeetCode:** [#290](https://leetcode.com/problems/word-pattern/)  
 **Código:** [solution.ts](solution.ts)
 
 ## Enunciado
@@ -36,6 +37,10 @@ Restricciones:
   - s contiene solo letras minúsculas y espacios ' '.
   - s no contiene espacios al inicio ni al final.
   - Todas las palabras de s están separadas por un solo espacio.
+
+## Estructuras y funciones usadas
+
+Ninguna. Solo tipos nativos.
 
 ## Enfoque
 

@@ -1,5 +1,6 @@
 /**
  * 242. Valid Anagram
+ * LeetCode: https://leetcode.com/problems/valid-anagram/
  * Dificultad: Fácil
  *
  * Dadas dos cadenas `s` y `t`, devuelve `true` si `t` es un anagrama de `s`, y

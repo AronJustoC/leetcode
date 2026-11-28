@@ -1,6 +1,7 @@
 # 1.6.26. Maximum Subarray
 
 **Sección:** Arrays  
+**LeetCode:** [#53](https://leetcode.com/problems/maximum-subarray/)  
 **Código:** [solution.ts](solution.ts)
 
 ## Enunciado
@@ -32,6 +33,10 @@ Restricciones:
 
 Follow-up: Si ya encontraste la solución O(n), intenta programar otra solución
 usando el enfoque de divide y vencerás, que es más sutil.
+
+## Estructuras y funciones usadas
+
+Ninguna. Solo tipos nativos.
 
 ## Enfoque
 

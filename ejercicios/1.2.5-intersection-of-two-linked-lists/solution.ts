@@ -1,7 +1,18 @@
+// ListNode: ../../src/dataStructures/LinkedList.ts
+// export class ListNode {
+//   val: number;
+//   next: ListNode | null;
+//
+//   constructor(val: number = 0, next: ListNode | null = null) {
+//     this.val = val;
+//     this.next = next;
+//   }
+// }
 import { ListNode } from '../../src/dataStructures/LinkedList';
 
 /**
  * 160. Intersection of Two Linked Lists
+ * LeetCode: https://leetcode.com/problems/intersection-of-two-linked-lists/
  * Dificultad: Fácil
  *
  * Dadas las cabezas de dos listas enlazadas simples `headA` y `headB`, devuelve el nodo en

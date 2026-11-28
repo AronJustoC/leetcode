@@ -1,6 +1,7 @@
 # 1.3.37. Count Univalue Subtrees
 
 **Sección:** Trees  
+**LeetCode:** [#250](https://leetcode.com/problems/count-univalue-subtrees/)  
 **Código:** [solution.ts](solution.ts)
 
 ## Enunciado
@@ -29,6 +30,25 @@ Ejemplo 3:
 Restricciones:
   - El número de nodos está en el rango [0, 1000].
   - -1000 <= Node.val <= 1000
+
+## Estructuras y funciones usadas
+
+- `TreeNode`: [../../src/dataStructures/TreeNode.ts](../../src/dataStructures/TreeNode.ts)
+
+```ts
+export class TreeNode {
+  val: number;
+  left: TreeNode | null;
+  right: TreeNode | null;
+
+  constructor(val: number = 0, left: TreeNode | null = null, right: TreeNode | null = null) {
+    this.val = val;
+    this.left = left;
+    this.right = right;
+  }
+}
+```
+
 
 ## Enfoque
 

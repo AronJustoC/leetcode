@@ -1,6 +1,7 @@
 # 1.2.4. Merge Two Sorted Lists
 
 **Sección:** Linked List  
+**LeetCode:** [#21](https://leetcode.com/problems/merge-two-sorted-lists/)  
 **Código:** [solution.ts](solution.ts)
 
 ## Enunciado
@@ -31,6 +32,23 @@ Restricciones:
   - El número de nodos en ambas listas está en el rango [0, 50].
   - -100 <= Node.val <= 100
   - Tanto list1 como list2 están ordenadas en orden no decreciente.
+
+## Estructuras y funciones usadas
+
+- `ListNode`: [../../src/dataStructures/LinkedList.ts](../../src/dataStructures/LinkedList.ts)
+
+```ts
+export class ListNode {
+  val: number;
+  next: ListNode | null;
+
+  constructor(val: number = 0, next: ListNode | null = null) {
+    this.val = val;
+    this.next = next;
+  }
+}
+```
+
 
 ## Enfoque
 

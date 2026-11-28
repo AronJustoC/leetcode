@@ -1,6 +1,7 @@
 # 1.2.8. Remove Linked List Elements
 
 **Sección:** Linked List  
+**LeetCode:** [#203](https://leetcode.com/problems/remove-linked-list-elements/)  
 **Código:** [solution.ts](solution.ts)
 
 ## Enunciado
@@ -27,6 +28,23 @@ Restricciones:
   - El número de nodos está en el rango [0, 10^4].
   - 1 <= Node.val <= 50
   - 0 <= val <= 50
+
+## Estructuras y funciones usadas
+
+- `ListNode`: [../../src/dataStructures/LinkedList.ts](../../src/dataStructures/LinkedList.ts)
+
+```ts
+export class ListNode {
+  val: number;
+  next: ListNode | null;
+
+  constructor(val: number = 0, next: ListNode | null = null) {
+    this.val = val;
+    this.next = next;
+  }
+}
+```
+
 
 ## Enfoque
 

@@ -1,6 +1,7 @@
 # 1.6.24. Product of Array Except Self
 
 **Sección:** Arrays  
+**LeetCode:** [#238](https://leetcode.com/problems/product-of-array-except-self/)  
 **Código:** [solution.ts](solution.ts)
 
 ## Enunciado
@@ -33,6 +34,10 @@ Restricciones:
 
 Follow-up: ¿Puedes resolver el problema con O(1) de espacio extra? (El arreglo de
 salida no cuenta como espacio extra para el análisis de complejidad espacial.)
+
+## Estructuras y funciones usadas
+
+Ninguna. Solo tipos nativos.
 
 ## Enfoque
 

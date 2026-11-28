@@ -1,6 +1,7 @@
 # 1.3.35. Verify Preorder Sequence in Binary Search Tree
 
 **Sección:** Trees  
+**LeetCode:** [#255](https://leetcode.com/problems/verify-preorder-sequence-in-binary-search-tree/)  
 **Código:** [solution.ts](solution.ts)
 
 ## Enunciado
@@ -25,6 +26,10 @@ Restricciones:
   - Todos los elementos de preorder son únicos.
 
 Follow-up: ¿Podrías hacerlo usando solo espacio constante?
+
+## Estructuras y funciones usadas
+
+Ninguna. Solo tipos nativos.
 
 ## Enfoque
 

@@ -1,6 +1,7 @@
 # 1.2.1. Linked List Cycle
 
 **Sección:** Linked List  
+**LeetCode:** [#141](https://leetcode.com/problems/linked-list-cycle/)  
 **Código:** [solution.ts](solution.ts)
 
 ## Enunciado
@@ -37,6 +38,23 @@ Restricciones:
   - pos es -1 o un índice válido de la lista.
 
 Follow-up: ¿Puedes resolverlo usando memoria O(1) (constante)?
+
+## Estructuras y funciones usadas
+
+- `ListNode`: [../../src/dataStructures/LinkedList.ts](../../src/dataStructures/LinkedList.ts)
+
+```ts
+export class ListNode {
+  val: number;
+  next: ListNode | null;
+
+  constructor(val: number = 0, next: ListNode | null = null) {
+    this.val = val;
+    this.next = next;
+  }
+}
+```
+
 
 ## Enfoque
 

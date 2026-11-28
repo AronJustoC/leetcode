@@ -1,6 +1,7 @@
 # 1.11.1. LRU Cache
 
 **Sección:** Design  
+**LeetCode:** [#146](https://leetcode.com/problems/lru-cache/)  
 **Código:** [solution.ts](solution.ts)
 
 ## Enunciado
@@ -44,6 +45,10 @@ Restricciones:
   - 0 <= key <= 10^4
   - 0 <= value <= 10^5
   - Se harán como máximo 2 * 10^5 llamadas a get y put.
+
+## Estructuras y funciones usadas
+
+Ninguna. Solo tipos nativos.
 
 ## Enfoque
 

@@ -1,7 +1,20 @@
+// TreeNode: ../../src/dataStructures/TreeNode.ts
+// export class TreeNode {
+//   val: number;
+//   left: TreeNode | null;
+//   right: TreeNode | null;
+//
+//   constructor(val: number = 0, left: TreeNode | null = null, right: TreeNode | null = null) {
+//     this.val = val;
+//     this.left = left;
+//     this.right = right;
+//   }
+// }
 import { TreeNode } from '../../src/dataStructures/TreeNode';
 
 /**
  * 106. Construct Binary Tree from Inorder and Postorder Traversal
+ * LeetCode: https://leetcode.com/problems/construct-binary-tree-from-inorder-and-postorder-traversal/
  * Dificultad: Media
  *
  * Dados dos arreglos de enteros `inorder` y `postorder`, donde `inorder` es el

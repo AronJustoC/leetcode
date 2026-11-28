@@ -1,6 +1,7 @@
 # 1.9.26. Paint Fence
 
 **Sección:** Maths  
+**LeetCode:** [#276](https://leetcode.com/problems/paint-fence/)  
 **Código:** [solution.ts](solution.ts)
 
 ## Enunciado
@@ -35,6 +36,10 @@ Restricciones:
   1 <= n <= 50
   1 <= k <= 10^5
   Los casos de prueba garantizan que la respuesta está en el rango [0, 2^31 - 1] para los n y k dados.
+
+## Estructuras y funciones usadas
+
+Ninguna. Solo tipos nativos.
 
 ## Enfoque
 

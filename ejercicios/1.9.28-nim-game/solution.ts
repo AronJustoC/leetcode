@@ -1,5 +1,6 @@
 /**
  * 292. Nim Game
+ * LeetCode: https://leetcode.com/problems/nim-game/
  *
  * Dificultad: Easy
  *

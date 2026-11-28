@@ -1,6 +1,7 @@
 # 1.3.21. Flatten Binary Tree to Linked List
 
 **Sección:** Trees  
+**LeetCode:** [#114](https://leetcode.com/problems/flatten-binary-tree-to-linked-list/)  
 **Código:** [solution.ts](solution.ts)
 
 ## Enunciado
@@ -34,6 +35,25 @@ Restricciones:
   - -100 <= Node.val <= 100
 
 Follow-up: ¿Puedes aplanar el árbol in-place (con O(1) de espacio extra)?
+
+## Estructuras y funciones usadas
+
+- `TreeNode`: [../../src/dataStructures/TreeNode.ts](../../src/dataStructures/TreeNode.ts)
+
+```ts
+export class TreeNode {
+  val: number;
+  left: TreeNode | null;
+  right: TreeNode | null;
+
+  constructor(val: number = 0, left: TreeNode | null = null, right: TreeNode | null = null) {
+    this.val = val;
+    this.left = left;
+    this.right = right;
+  }
+}
+```
+
 
 ## Enfoque
 

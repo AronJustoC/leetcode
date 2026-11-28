@@ -1,6 +1,7 @@
 # 1.2.2. Reverse Linked List
 
 **Sección:** Linked List  
+**LeetCode:** [https://leetcode.com/problems/reverse-linked-list/](https://leetcode.com/problems/reverse-linked-list/)  
 **Código:** [solution.ts](solution.ts)
 
 ## Enunciado
@@ -11,6 +12,23 @@ Given the head of a singly linked list, reverse the list, and return the reverse
 
 Time Complexity: O(n)
 Space Complexity: O(1)
+
+## Estructuras y funciones usadas
+
+- `ListNode`: [../../src/dataStructures/LinkedList.ts](../../src/dataStructures/LinkedList.ts)
+
+```ts
+export class ListNode {
+  val: number;
+  next: ListNode | null;
+
+  constructor(val: number = 0, next: ListNode | null = null) {
+    this.val = val;
+    this.next = next;
+  }
+}
+```
+
 
 ## Enfoque
 

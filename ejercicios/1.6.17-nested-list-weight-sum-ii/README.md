@@ -1,6 +1,7 @@
 # 1.6.17. Nested List Weight Sum II
 
 **Sección:** Arrays  
+**LeetCode:** [#364](https://leetcode.com/problems/nested-list-weight-sum-ii/)  
 **Código:** [solution.ts](solution.ts)
 
 ## Enunciado
@@ -35,6 +36,50 @@ Restricciones:
   - Los valores de los enteros en la lista anidada están en el rango [-100, 100].
   - La profundidad máxima de cualquier entero es menor o igual a 50.
   - No hay listas vacías.
+
+## Estructuras y funciones usadas
+
+- `NestedInteger`: [../1.6.16-nested-list-weight-sum/solution.ts](../1.6.16-nested-list-weight-sum/solution.ts)
+
+```ts
+export class NestedInteger {
+  private value: number | null;
+  private list: NestedInteger[];
+
+  constructor(value?: number) {
+    this.value = value === undefined ? null : value;
+    this.list = [];
+  }
+
+  /** Devuelve true si este NestedInteger contiene un único entero. */
+  isInteger(): boolean {
+    return this.value !== null;
+  }
+
+  /** Devuelve el entero si contiene un único entero; si no, null. */
+  getInteger(): number | null {
+    return this.value;
+  }
+
+  /** Asigna un único entero a este NestedInteger. */
+  setInteger(value: number): void {
+    this.value = value;
+    this.list = [];
+  }
+
+  /** Agrega un elemento a la lista de este NestedInteger. */
+  add(elem: NestedInteger): void {
+    this.value = null;
+    this.list.push(elem);
+  }
+
+  /** Devuelve la lista anidada si contiene una lista; si no, un arreglo vacío. */
+  getList(): NestedInteger[] {
+    return this.list;
+  }
+}
+```
+
 
 ## Enfoque
 

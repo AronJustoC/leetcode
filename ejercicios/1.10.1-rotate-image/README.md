@@ -1,6 +1,7 @@
 # 1.10.1. Rotate Image
 
 **Sección:** Matrix  
+**LeetCode:** [#48](https://leetcode.com/problems/rotate-image/)  
 **Código:** [solution.ts](solution.ts)
 
 ## Enunciado
@@ -27,6 +28,10 @@ Restricciones:
   n == matrix.length == matrix[i].length
   1 <= n <= 20
   -1000 <= matrix[i][j] <= 1000
+
+## Estructuras y funciones usadas
+
+Ninguna. Solo tipos nativos.
 
 ## Enfoque
 

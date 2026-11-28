@@ -1,5 +1,6 @@
 /**
  * 42. Trapping Rain Water
+ * LeetCode: https://leetcode.com/problems/trapping-rain-water/
  * Dificultad: Hard
  *
  * Dados `n` enteros no negativos que representan un mapa de elevación donde el

@@ -1,5 +1,6 @@
 /**
  * 169. Majority Element
+ * LeetCode: https://leetcode.com/problems/majority-element/
  * Dificultad: Easy
  *
  * Dado un arreglo `nums` de tamaño `n`, devuelve el elemento mayoritario.

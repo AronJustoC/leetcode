@@ -1,6 +1,7 @@
 # 1.9.23. Super Ugly Number
 
 **Sección:** Maths  
+**LeetCode:** [#313](https://leetcode.com/problems/super-ugly-number/)  
 **Código:** [solution.ts](solution.ts)
 
 ## Enunciado
@@ -35,6 +36,10 @@ Restricciones:
   2 <= primes[i] <= 1000
   Se garantiza que primes[i] es un número primo.
   Todos los valores de primes son únicos y están ordenados de forma ascendente.
+
+## Estructuras y funciones usadas
+
+Ninguna. Solo tipos nativos.
 
 ## Enfoque
 

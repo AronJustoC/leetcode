@@ -1,5 +1,6 @@
 /**
  * 290. Word Pattern
+ * LeetCode: https://leetcode.com/problems/word-pattern/
  * Dificultad: Fácil
  *
  * Dado un patrón `pattern` y una cadena `s`, determina si `s` sigue el mismo patrón.

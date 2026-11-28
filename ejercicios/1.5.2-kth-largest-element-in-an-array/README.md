@@ -1,6 +1,7 @@
 # 1.5.2. Kth Largest Element in an Array
 
 **Sección:** Heaps  
+**LeetCode:** [#215](https://leetcode.com/problems/kth-largest-element-in-an-array/)  
 **Código:** [solution.ts](solution.ts)
 
 ## Enunciado
@@ -27,6 +28,10 @@ Ejemplo 2:
 Restricciones:
   - 1 <= k <= nums.length <= 10^5
   - -10^4 <= nums[i] <= 10^4
+
+## Estructuras y funciones usadas
+
+Ninguna. Solo tipos nativos.
 
 ## Enfoque
 

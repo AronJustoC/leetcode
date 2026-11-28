@@ -1,7 +1,18 @@
+// ListNode: ../../src/dataStructures/LinkedList.ts
+// export class ListNode {
+//   val: number;
+//   next: ListNode | null;
+//
+//   constructor(val: number = 0, next: ListNode | null = null) {
+//     this.val = val;
+//     this.next = next;
+//   }
+// }
 import { ListNode } from '../../src/dataStructures/LinkedList';
 
 /**
  * 142. Linked List Cycle II
+ * LeetCode: https://leetcode.com/problems/linked-list-cycle-ii/
  * Dificultad: Media
  *
  * Dada la cabeza de una lista enlazada, devuelve el nodo donde comienza el ciclo.

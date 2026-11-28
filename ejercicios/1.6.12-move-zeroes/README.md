@@ -1,6 +1,7 @@
 # 1.6.12. Move Zeroes
 
 **Sección:** Arrays  
+**LeetCode:** [#283](https://leetcode.com/problems/move-zeroes/)  
 **Código:** [solution.ts](solution.ts)
 
 ## Enunciado
@@ -26,6 +27,10 @@ Restricciones:
   - -2^31 <= nums[i] <= 2^31 - 1
 
 Follow-up: ¿Puedes minimizar el número total de operaciones realizadas?
+
+## Estructuras y funciones usadas
+
+Ninguna. Solo tipos nativos.
 
 ## Enfoque
 

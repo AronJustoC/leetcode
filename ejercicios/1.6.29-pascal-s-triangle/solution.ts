@@ -1,5 +1,6 @@
 /**
  * 118. Pascal's Triangle
+ * LeetCode: https://leetcode.com/problems/pascals-triangle/
  * Dificultad: Easy
  *
  * Dado un entero `numRows`, devuelve las primeras `numRows` filas del triángulo

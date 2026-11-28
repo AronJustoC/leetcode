@@ -1,6 +1,7 @@
 # 1.2.12. Remove Nth node from End of List
 
 **Sección:** Linked List  
+**LeetCode:** [#19](https://leetcode.com/problems/remove-nth-node-from-end-of-list/)  
 **Código:** [solution.ts](solution.ts)
 
 ## Enunciado
@@ -31,6 +32,23 @@ Restricciones:
   - 1 <= n <= sz
 
 Follow-up: ¿Puedes hacerlo en una sola pasada?
+
+## Estructuras y funciones usadas
+
+- `ListNode`: [../../src/dataStructures/LinkedList.ts](../../src/dataStructures/LinkedList.ts)
+
+```ts
+export class ListNode {
+  val: number;
+  next: ListNode | null;
+
+  constructor(val: number = 0, next: ListNode | null = null) {
+    this.val = val;
+    this.next = next;
+  }
+}
+```
+
 
 ## Enfoque
 

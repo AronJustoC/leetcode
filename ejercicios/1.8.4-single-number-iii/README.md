@@ -1,6 +1,7 @@
 # 1.8.4. Single Number III
 
 **Sección:** Bit Manipulation  
+**LeetCode:** [#260](https://leetcode.com/problems/single-number-iii/)  
 **Código:** [solution.ts](solution.ts)
 
 ## Enunciado
@@ -32,6 +33,10 @@ Restricciones:
   - 2 <= nums.length <= 3 * 10^4
   - -2^31 <= nums[i] <= 2^31 - 1
   - Cada entero de nums aparece dos veces excepto dos enteros que aparecen una vez.
+
+## Estructuras y funciones usadas
+
+Ninguna. Solo tipos nativos.
 
 ## Enfoque
 

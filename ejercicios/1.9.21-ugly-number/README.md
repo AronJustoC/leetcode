@@ -1,6 +1,7 @@
 # 1.9.21. Ugly Number
 
 **Sección:** Maths  
+**LeetCode:** [#263](https://leetcode.com/problems/ugly-number/)  
 **Código:** [solution.ts](solution.ts)
 
 ## Enunciado
@@ -31,6 +32,10 @@ Ejemplo 3:
 
 Restricciones:
   -2^31 <= n <= 2^31 - 1
+
+## Estructuras y funciones usadas
+
+Ninguna. Solo tipos nativos.
 
 ## Enfoque
 

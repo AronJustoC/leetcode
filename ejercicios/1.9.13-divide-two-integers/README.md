@@ -1,6 +1,7 @@
 # 1.9.13. Divide Two Integers
 
 **Sección:** Maths  
+**LeetCode:** [#29](https://leetcode.com/problems/divide-two-integers/)  
 **Código:** [solution.ts](solution.ts)
 
 ## Enunciado
@@ -35,6 +36,10 @@ Ejemplo 2:
 Restricciones:
   -2^31 <= dividend, divisor <= 2^31 - 1
   divisor != 0
+
+## Estructuras y funciones usadas
+
+Ninguna. Solo tipos nativos.
 
 ## Enfoque
 

@@ -1,6 +1,7 @@
 # 1.7.1. Valid Anagram
 
 **Sección:** Strings  
+**LeetCode:** [#242](https://leetcode.com/problems/valid-anagram/)  
 **Código:** [solution.ts](solution.ts)
 
 ## Enunciado
@@ -28,6 +29,10 @@ Restricciones:
 
 Follow-up: ¿Qué pasaría si las entradas contienen caracteres Unicode? ¿Cómo
 adaptarías tu solución a ese caso?
+
+## Estructuras y funciones usadas
+
+Ninguna. Solo tipos nativos.
 
 ## Enfoque
 
