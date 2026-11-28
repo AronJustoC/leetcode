@@ -1,0 +1,29 @@
+import { TreeNode } from '../../dataStructures/TreeNode';
+
+/**
+ * 108. Convert Sorted Array to Binary Search Tree
+ * Dificultad: Fácil
+ *
+ * Dado un arreglo de enteros `nums` ordenado de forma ascendente, conviértelo
+ * en un árbol binario de búsqueda balanceado en altura.
+ *
+ * Ejemplo 1:
+ *   Input: nums = [-10,-3,0,5,9]
+ *   Output: [0,-3,9,-10,null,5]
+ *   Explicación: [0,-10,5,null,-3,null,9] también es aceptado.
+ *
+ * Ejemplo 2:
+ *   Input: nums = [1,3]
+ *   Output: [3,1]
+ *   Explicación: [1,null,3] y [3,1] son ambos BSTs balanceados en altura.
+ *
+ * Restricciones:
+ *   - 1 <= nums.length <= 10^4
+ *   - -10^4 <= nums[i] <= 10^4
+ *   - nums está ordenado en orden estrictamente creciente.
+ */
+export function sortedArrayToBST(nums: number[]): TreeNode | null {
+  void nums;
+  // TODO: escribe tu solución aquí
+  throw new Error('Not implemented');
+}
