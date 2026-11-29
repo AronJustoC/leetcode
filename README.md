@@ -82,18 +82,18 @@ npm run lint
 ## 📁 Estructura del Proyecto
 
 ```
+ejercicios/
+├── 1.2-linkedLists/     # Cada ejercicio: <n.m.k-slug>/ con solution.ts y README.md
+├── 1.3-trees/
+├── 1.4-graphs/
+├── 1.5-heaps/
+├── 1.6-arrays/
+├── 1.7-strings/
+├── 1.8-bitManipulation/
+├── 1.9-maths/
+├── 1.10-matrix/
+└── 1.11-design/
 src/
-├── solutions/
-│   ├── linkedLists/     # Soluciones de Linked Lists
-│   ├── trees/          # Soluciones de Trees
-│   ├── graphs/         # Soluciones de Graphs
-│   ├── arrays/         # Soluciones de Arrays
-│   ├── strings/        # Soluciones de Strings
-│   ├── heaps/          # Soluciones de Heaps
-│   ├── bitManipulation/# Soluciones de Bit Manipulation
-│   ├── maths/          # Soluciones de Maths
-│   ├── matrix/         # Soluciones de Matrix
-│   └── design/         # Problemas de Design
 ├── dataStructures/     # Estructuras de datos base (LinkedList, TreeNode, etc.)
 ├── utils/              # Funciones utilitarias
 ├── __tests__/          # Tests (Jest)
@@ -123,7 +123,7 @@ export function solutionName(...): ReturnType {
 Ejemplo de test para una nueva solución:
 
 ```typescript
-import { myFunction } from '../solutions/category/MyFunction';
+import { myFunction } from '../../ejercicios/<tema>/<n.m.k-slug>/solution';
 
 describe('MyFunction', () => {
   it('should solve the problem', () => {
@@ -147,7 +147,7 @@ describe('MyFunction', () => {
 Cada ejercicio completado debe tener su propio commit:
 
 ```bash
-git add src/solutions/arrays/TwoSum.ts src/__tests__/TwoSum.test.ts
+git add ejercicios/1.6-arrays/1.6.8-two-sum/solution.ts src/__tests__/TwoSum.test.ts
 git commit -m "feat(arrays): add Two Sum solution with tests"
 ```
 
