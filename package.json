@@ -1,8 +1,8 @@
 {
-  "name": "ecoomerce-cultitenant",
+  "name": "leetcode",
   "version": "1.0.0",
   "description": "",
-  "main": "index.js",
+  "main": "dist/src/index.js",
   "scripts": {
     "build": "tsc",
     "dev": "ts-node src/index.ts",
