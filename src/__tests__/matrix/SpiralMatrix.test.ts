@@ -1,4 +1,4 @@
-import { spiralOrder } from '../../solutions/matrix/SpiralMatrix';
+import { spiralOrder } from '../../../ejercicios/1.10-matrix/1.10.5-spiral-matrix/solution';
 
 describe('54. Spiral Matrix', () => {
   it('ejemplo 1', () =>

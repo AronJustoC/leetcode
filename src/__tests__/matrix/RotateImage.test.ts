@@ -1,4 +1,4 @@
-import { rotate } from '../../solutions/matrix/RotateImage';
+import { rotate } from '../../../ejercicios/1.10-matrix/1.10.1-rotate-image/solution';
 
 describe('48. Rotate Image', () => {
   it('ejemplo 1', () => {

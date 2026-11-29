@@ -1,4 +1,4 @@
-import { getSum } from '../../solutions/bitManipulation/SumOfTwoIntegers';
+import { getSum } from '../../../ejercicios/1.8-bitManipulation/1.8.1-sum-of-two-integers/solution';
 
 describe('371. Sum of Two Integers', () => {
   it('Ejemplo 1', () => {

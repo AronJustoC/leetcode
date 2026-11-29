@@ -1,4 +1,4 @@
-import { reverseString } from '../../solutions/strings/ReverseString';
+import { reverseString } from '../../../ejercicios/1.7-strings/1.7.6-reverse-string/solution';
 
 const run = (input: string[]): string[] => {
   const s = [...input];

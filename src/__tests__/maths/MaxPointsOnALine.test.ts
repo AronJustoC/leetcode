@@ -1,4 +1,4 @@
-import { maxPoints } from '../../solutions/maths/MaxPointsOnALine';
+import { maxPoints } from '../../../ejercicios/1.9-maths/1.9.15-max-points-on-a-line/solution';
 
 describe('149. Max Points on a Line', () => {
   it('ejemplo 1', () => expect(maxPoints([[1, 1], [2, 2], [3, 3]])).toBe(3));

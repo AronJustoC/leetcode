@@ -1,4 +1,4 @@
-import { setZeroes } from '../../solutions/matrix/SetMatrixZeroes';
+import { setZeroes } from '../../../ejercicios/1.10-matrix/1.10.2-set-matrix-zeroes/solution';
 
 describe('73. Set Matrix Zeroes', () => {
   it('ejemplo 1', () => {

@@ -1,4 +1,4 @@
-import { depthSum, buildNestedList } from '../../solutions/arrays/NestedListWeightSum';
+import { depthSum, buildNestedList } from '../../../ejercicios/1.6-arrays/1.6.16-nested-list-weight-sum/solution';
 
 describe('339. Nested List Weight Sum', () => {
   it('ejemplo 1', () => expect(depthSum(buildNestedList([[1, 1], 2, [1, 1]]))).toBe(10));

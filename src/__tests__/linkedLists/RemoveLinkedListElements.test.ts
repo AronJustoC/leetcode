@@ -1,4 +1,4 @@
-import { removeElements } from '../../solutions/linkedLists/RemoveLinkedListElements';
+import { removeElements } from '../../../ejercicios/1.2-linkedLists/1.2.8-remove-linked-list-elements/solution';
 import { arrayToList, listToArray } from '../../utils/listHelpers';
 
 const run = (a: number[], v: number) => listToArray(removeElements(arrayToList(a), v));

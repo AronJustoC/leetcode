@@ -1,4 +1,4 @@
-import { containsDuplicate } from '../../solutions/arrays/ContainsDuplicate';
+import { containsDuplicate } from '../../../ejercicios/1.6-arrays/1.6.3-contains-duplicate/solution';
 
 describe('217. Contains Duplicate', () => {
   it('ejemplo 1', () => expect(containsDuplicate([1, 2, 3, 1])).toBe(true));

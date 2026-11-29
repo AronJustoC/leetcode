@@ -1,4 +1,4 @@
-import { closestValue } from '../../solutions/trees/ClosestBinarySearchTreeValue';
+import { closestValue } from '../../../ejercicios/1.3-trees/1.3.6-closest-bst-value/solution';
 import { arrayToTree } from '../../utils/treeHelpers';
 
 describe('270. Closest Binary Search Tree Value', () => {

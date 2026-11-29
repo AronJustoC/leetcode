@@ -1,4 +1,4 @@
-import { addDigits } from '../../solutions/maths/AddDigits';
+import { addDigits } from '../../../ejercicios/1.9-maths/1.9.20-add-digits/solution';
 
 describe('258. Add Digits', () => {
   it('ejemplo 1', () => expect(addDigits(38)).toBe(2));

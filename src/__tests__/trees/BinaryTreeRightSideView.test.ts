@@ -1,4 +1,4 @@
-import { rightSideView } from '../../solutions/trees/BinaryTreeRightSideView';
+import { rightSideView } from '../../../ejercicios/1.3-trees/1.3.29-binary-tree-right-side-view/solution';
 import { arrayToTree } from '../../utils/treeHelpers';
 
 describe('199. Binary Tree Right Side View', () => {

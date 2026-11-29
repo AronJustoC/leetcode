@@ -1,4 +1,4 @@
-import { sumNumbers } from '../../solutions/trees/SumRootToLeafNumbers';
+import { sumNumbers } from '../../../ejercicios/1.3-trees/1.3.30-sum-root-to-leaf-numbers/solution';
 import { arrayToTree } from '../../utils/treeHelpers';
 
 describe('129. Sum Root to Leaf Numbers', () => {

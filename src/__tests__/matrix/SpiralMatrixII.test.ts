@@ -1,4 +1,4 @@
-import { generateMatrix } from '../../solutions/matrix/SpiralMatrixII';
+import { generateMatrix } from '../../../ejercicios/1.10-matrix/1.10.6-spiral-matrix-ii/solution';
 
 describe('59. Spiral Matrix II', () => {
   it('ejemplo 1', () => expect(generateMatrix(3)).toEqual([[1, 2, 3], [8, 9, 4], [7, 6, 5]]));

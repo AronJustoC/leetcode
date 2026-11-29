@@ -1,4 +1,4 @@
-import { validTree } from '../../solutions/graphs/GraphValidTree';
+import { validTree } from '../../../ejercicios/1.4-graphs/1.4.3-graph-valid-tree/solution';
 
 describe('261. Graph Valid Tree', () => {
   it('Ejemplo 1', () => {

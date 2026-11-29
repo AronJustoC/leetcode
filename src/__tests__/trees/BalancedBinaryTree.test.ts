@@ -1,4 +1,4 @@
-import { isBalanced } from '../../solutions/trees/BalancedBinaryTree';
+import { isBalanced } from '../../../ejercicios/1.3-trees/1.3.5-balanced-binary-tree/solution';
 import { arrayToTree } from '../../utils/treeHelpers';
 
 describe('110. Balanced Binary Tree', () => {

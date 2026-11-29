@@ -1,4 +1,4 @@
-import { binaryTreePaths } from '../../solutions/trees/BinaryTreePaths';
+import { binaryTreePaths } from '../../../ejercicios/1.3-trees/1.3.23-binary-tree-paths/solution';
 import { arrayToTree } from '../../utils/treeHelpers';
 
 const run = (arr: Array<number | null>): string[] => binaryTreePaths(arrayToTree(arr)).sort();

@@ -1,4 +1,4 @@
-import { isValidBST } from '../../solutions/trees/ValidateBinarySearchTree';
+import { isValidBST } from '../../../ejercicios/1.3-trees/1.3.18-validate-binary-search-tree/solution';
 import { arrayToTree } from '../../utils/treeHelpers';
 
 describe('98. Validate Binary Search Tree', () => {

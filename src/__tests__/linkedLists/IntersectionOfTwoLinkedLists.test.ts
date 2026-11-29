@@ -1,4 +1,4 @@
-import { getIntersectionNode } from '../../solutions/linkedLists/IntersectionOfTwoLinkedLists';
+import { getIntersectionNode } from '../../../ejercicios/1.2-linkedLists/1.2.5-intersection-of-two-linked-lists/solution';
 import { arrayToList, createIntersectingLists } from '../../utils/listHelpers';
 
 function check(listA: number[], listB: number[], skipA: number, skipB: number) {

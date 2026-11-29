@@ -1,4 +1,4 @@
-import { lowestCommonAncestor } from '../../solutions/trees/LowestCommonAncestorOfABinaryTree';
+import { lowestCommonAncestor } from '../../../ejercicios/1.3-trees/1.3.12-lowest-common-ancestor-in-a-binary-tree/solution';
 import { arrayToTree, findNode } from '../../utils/treeHelpers';
 
 const run = (arr: Array<number | null>, p: number, q: number): number | undefined => {

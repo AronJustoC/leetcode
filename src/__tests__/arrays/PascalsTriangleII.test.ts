@@ -1,4 +1,4 @@
-import { getRow } from '../../solutions/arrays/PascalsTriangleII';
+import { getRow } from '../../../ejercicios/1.6-arrays/1.6.30-pascal-s-triangle-ii/solution';
 
 describe("119. Pascal's Triangle II", () => {
   it('ejemplo 1', () => expect(getRow(3)).toEqual([1, 3, 3, 1]));

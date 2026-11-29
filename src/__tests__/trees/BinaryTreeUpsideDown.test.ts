@@ -1,4 +1,4 @@
-import { upsideDownBinaryTree } from '../../solutions/trees/BinaryTreeUpsideDown';
+import { upsideDownBinaryTree } from '../../../ejercicios/1.3-trees/1.3.36-binary-tree-upside-down/solution';
 import { arrayToTree, treeToArray } from '../../utils/treeHelpers';
 
 const run = (arr: Array<number | null>): Array<number | null> => treeToArray(upsideDownBinaryTree(arrayToTree(arr)));

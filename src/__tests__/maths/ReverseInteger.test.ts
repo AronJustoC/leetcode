@@ -1,4 +1,4 @@
-import { reverse } from '../../solutions/maths/ReverseInteger';
+import { reverse } from '../../../ejercicios/1.9-maths/1.9.1-reverse-integer/solution';
 
 describe('7. Reverse Integer', () => {
   it('ejemplo 1', () => expect(reverse(123)).toBe(321));

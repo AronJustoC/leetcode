@@ -1,4 +1,4 @@
-import { isSymmetric } from '../../solutions/trees/SymmetricTree';
+import { isSymmetric } from '../../../ejercicios/1.3-trees/1.3.4-symmetric-tree/solution';
 import { arrayToTree } from '../../utils/treeHelpers';
 
 describe('101. Symmetric Tree', () => {

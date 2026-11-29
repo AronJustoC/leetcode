@@ -1,4 +1,4 @@
-import { titleToNumber } from '../../solutions/maths/ExcelSheetColumnNumber';
+import { titleToNumber } from '../../../ejercicios/1.9-maths/1.9.7-excel-sheet-column-number/solution';
 
 describe('171. Excel Sheet Column Number', () => {
   it('ejemplo 1', () => expect(titleToNumber('A')).toBe(1));

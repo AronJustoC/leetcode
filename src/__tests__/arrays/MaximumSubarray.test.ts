@@ -1,4 +1,4 @@
-import { maxSubArray } from '../../solutions/arrays/MaximumSubarray';
+import { maxSubArray } from '../../../ejercicios/1.6-arrays/1.6.26-maximum-subarray/solution';
 
 describe('53. Maximum Subarray', () => {
   it('ejemplo 1', () => expect(maxSubArray([-2, 1, -3, 4, -1, 2, 1, -5, 4])).toBe(6));

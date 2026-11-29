@@ -1,4 +1,4 @@
-import { kSmallestPairs } from '../../solutions/maths/FindKPairsWithSmallestSums';
+import { kSmallestPairs } from '../../../ejercicios/1.9-maths/1.9.24-find-k-pairs-with-smallest-sums/solution';
 
 // Compara por multiconjunto de sumas (el orden entre pares de igual suma puede variar)
 const sums = (pairs: number[][]): number[] => pairs.map(([a, b]) => a + b).sort((x, y) => x - y);

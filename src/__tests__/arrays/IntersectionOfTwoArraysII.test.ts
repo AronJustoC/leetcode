@@ -1,4 +1,4 @@
-import { intersect } from '../../solutions/arrays/IntersectionOfTwoArraysII';
+import { intersect } from '../../../ejercicios/1.6-arrays/1.6.19-intersection-of-two-arrays-ii/solution';
 
 const sort = (a: number[]) => [...a].sort((x, y) => x - y);
 

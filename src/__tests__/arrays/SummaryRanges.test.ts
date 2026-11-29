@@ -1,4 +1,4 @@
-import { summaryRanges } from '../../solutions/arrays/SummaryRanges';
+import { summaryRanges } from '../../../ejercicios/1.6-arrays/1.6.31-summary-ranges/solution';
 
 describe('228. Summary Ranges', () => {
   it('ejemplo 1', () => expect(summaryRanges([0, 1, 2, 4, 5, 7])).toEqual(['0->2', '4->5', '7']));

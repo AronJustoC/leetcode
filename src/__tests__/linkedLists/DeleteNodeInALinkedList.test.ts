@@ -1,4 +1,4 @@
-import { deleteNode } from '../../solutions/linkedLists/DeleteNodeInALinkedList';
+import { deleteNode } from '../../../ejercicios/1.2-linkedLists/1.2.3-delete-node-in-a-linked-list/solution';
 import { arrayToList, getNodeAt, listToArray } from '../../utils/listHelpers';
 
 function run(arr: number[], index: number): number[] {

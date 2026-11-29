@@ -1,4 +1,4 @@
-import { maxProfit } from '../../solutions/arrays/BestTimeToBuyAndSellStockII';
+import { maxProfit } from '../../../ejercicios/1.6-arrays/1.6.27-best-time-to-buy-and-sell-stock-ii/solution';
 
 describe('122. Best Time to Buy and Sell Stock II', () => {
   it('ejemplo 1', () => expect(maxProfit([7, 1, 5, 3, 6, 4])).toBe(7));

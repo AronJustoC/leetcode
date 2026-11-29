@@ -1,4 +1,4 @@
-import { Codec } from '../../solutions/trees/SerializeAndDeserializeBinaryTree';
+import { Codec } from '../../../ejercicios/1.3-trees/1.3.38-serialize-and-deserialize-binary-tree/solution';
 import { arrayToTree, treeToArray } from '../../utils/treeHelpers';
 
 const roundTrip = (arr: Array<number | null>): Array<number | null> => {

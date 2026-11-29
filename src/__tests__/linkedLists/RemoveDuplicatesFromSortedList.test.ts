@@ -1,4 +1,4 @@
-import { deleteDuplicates } from '../../solutions/linkedLists/RemoveDuplicatesFromSortedList';
+import { deleteDuplicates } from '../../../ejercicios/1.2-linkedLists/1.2.9-remove-duplicates-from-sorted-linked-list/solution';
 import { arrayToList, listToArray } from '../../utils/listHelpers';
 
 const run = (a: number[]) => listToArray(deleteDuplicates(arrayToList(a)));

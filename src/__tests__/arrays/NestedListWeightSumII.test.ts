@@ -1,5 +1,5 @@
-import { depthSumInverse } from '../../solutions/arrays/NestedListWeightSumII';
-import { buildNestedList } from '../../solutions/arrays/NestedListWeightSum';
+import { depthSumInverse } from '../../../ejercicios/1.6-arrays/1.6.17-nested-list-weight-sum-ii/solution';
+import { buildNestedList } from '../../../ejercicios/1.6-arrays/1.6.17-nested-list-weight-sum-ii/solution';
 
 describe('364. Nested List Weight Sum II', () => {
   it('ejemplo 1', () => expect(depthSumInverse(buildNestedList([[1, 1], 2, [1, 1]]))).toBe(8));

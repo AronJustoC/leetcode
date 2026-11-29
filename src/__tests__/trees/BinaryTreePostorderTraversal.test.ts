@@ -1,4 +1,4 @@
-import { postorderTraversal } from '../../solutions/trees/BinaryTreePostorderTraversal';
+import { postorderTraversal } from '../../../ejercicios/1.3-trees/1.3.7-postorder-traversal/solution';
 import { arrayToTree } from '../../utils/treeHelpers';
 
 describe('145. Binary Tree Postorder Traversal', () => {

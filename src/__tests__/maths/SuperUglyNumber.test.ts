@@ -1,4 +1,4 @@
-import { nthSuperUglyNumber } from '../../solutions/maths/SuperUglyNumber';
+import { nthSuperUglyNumber } from '../../../ejercicios/1.9-maths/1.9.23-super-ugly-number/solution';
 
 describe('313. Super Ugly Number', () => {
   it('ejemplo 1', () => expect(nthSuperUglyNumber(12, [2, 7, 13, 19])).toBe(32));

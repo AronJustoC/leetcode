@@ -1,4 +1,4 @@
-import { countUnivalSubtrees } from '../../solutions/trees/CountUnivalueSubtrees';
+import { countUnivalSubtrees } from '../../../ejercicios/1.3-trees/1.3.37-count-univalue-subtrees/solution';
 import { arrayToTree } from '../../utils/treeHelpers';
 
 describe('250. Count Univalue Subtrees', () => {

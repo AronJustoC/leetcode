@@ -1,4 +1,4 @@
-import { mergeTwoLists } from '../../solutions/linkedLists/MergeTwoSortedLists';
+import { mergeTwoLists } from '../../../ejercicios/1.2-linkedLists/1.2.4-merge-two-sorted-lists/solution';
 import { arrayToList, listToArray } from '../../utils/listHelpers';
 
 const run = (a: number[], b: number[]) => listToArray(mergeTwoLists(arrayToList(a), arrayToList(b)));

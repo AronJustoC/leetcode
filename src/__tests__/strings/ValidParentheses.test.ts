@@ -1,4 +1,4 @@
-import { isValid } from '../../solutions/strings/ValidParentheses';
+import { isValid } from '../../../ejercicios/1.7-strings/1.7.4-valid-parentheses/solution';
 
 describe('20. Valid Parentheses', () => {
   it('Ejemplo 1', () => {

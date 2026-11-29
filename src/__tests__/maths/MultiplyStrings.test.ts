@@ -1,4 +1,4 @@
-import { multiply } from '../../solutions/maths/MultiplyStrings';
+import { multiply } from '../../../ejercicios/1.9-maths/1.9.14-multiply-strings/solution';
 
 describe('43. Multiply Strings', () => {
   it('ejemplo 1', () => expect(multiply('2', '3')).toBe('6'));

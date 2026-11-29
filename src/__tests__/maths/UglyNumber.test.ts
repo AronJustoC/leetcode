@@ -1,4 +1,4 @@
-import { isUgly } from '../../solutions/maths/UglyNumber';
+import { isUgly } from '../../../ejercicios/1.9-maths/1.9.21-ugly-number/solution';
 
 describe('263. Ugly Number', () => {
   it('ejemplo 1', () => expect(isUgly(6)).toBe(true));

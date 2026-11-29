@@ -1,4 +1,4 @@
-import { numIslands } from '../../solutions/graphs/NumberOfIslands';
+import { numIslands } from '../../../ejercicios/1.4-graphs/1.4.5-number-of-islands/solution';
 
 const toGrid = (rows: string[]): string[][] => rows.map((r) => r.split(''));
 

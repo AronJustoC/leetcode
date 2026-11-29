@@ -1,4 +1,4 @@
-import { countPrimes } from '../../solutions/maths/CountPrimes';
+import { countPrimes } from '../../../ejercicios/1.9-maths/1.9.11-count-primes/solution';
 
 describe('204. Count Primes', () => {
   it('ejemplo 1', () => expect(countPrimes(10)).toBe(4));

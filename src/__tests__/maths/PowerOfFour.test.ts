@@ -1,4 +1,4 @@
-import { isPowerOfFour } from '../../solutions/maths/PowerOfFour';
+import { isPowerOfFour } from '../../../ejercicios/1.9-maths/1.9.19-power-of-four/solution';
 
 describe('342. Power of Four', () => {
   it('ejemplo 1', () => expect(isPowerOfFour(16)).toBe(true));

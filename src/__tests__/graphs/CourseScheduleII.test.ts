@@ -1,4 +1,4 @@
-import { findOrder } from '../../solutions/graphs/CourseScheduleII';
+import { findOrder } from '../../../ejercicios/1.4-graphs/1.4.4-course-schedule-ii/solution';
 
 /** Verifica que `order` sea un orden topológico válido. */
 function isValidOrder(numCourses: number, prerequisites: number[][], order: number[]): boolean {

@@ -1,4 +1,4 @@
-import { divide } from '../../solutions/maths/DivideTwoIntegers';
+import { divide } from '../../../ejercicios/1.9-maths/1.9.13-divide-two-integers/solution';
 
 describe('29. Divide Two Integers', () => {
   it('ejemplo 1', () => expect(divide(10, 3)).toBe(3));

@@ -1,4 +1,4 @@
-import { findMin } from '../../solutions/arrays/FindMinimumInRotatedSortedArray';
+import { findMin } from '../../../ejercicios/1.6-arrays/1.6.28-find-minimum-in-rotated-sorted-array/solution';
 
 describe('153. Find Minimum in Rotated Sorted Array', () => {
   it('ejemplo 1', () => expect(findMin([3, 4, 5, 1, 2])).toBe(1));

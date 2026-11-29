@@ -1,4 +1,4 @@
-import { minDepth } from '../../solutions/trees/MinimumDepthOfBinaryTree';
+import { minDepth } from '../../../ejercicios/1.3-trees/1.3.19-minimum-depth-of-binary-tree/solution';
 import { arrayToTree } from '../../utils/treeHelpers';
 
 describe('111. Minimum Depth of Binary Tree', () => {

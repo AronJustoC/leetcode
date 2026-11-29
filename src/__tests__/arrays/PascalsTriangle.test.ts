@@ -1,4 +1,4 @@
-import { generate } from '../../solutions/arrays/PascalsTriangle';
+import { generate } from '../../../ejercicios/1.6-arrays/1.6.29-pascal-s-triangle/solution';
 
 describe("118. Pascal's Triangle", () => {
   it('ejemplo 1', () =>

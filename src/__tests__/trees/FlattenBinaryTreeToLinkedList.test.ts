@@ -1,4 +1,4 @@
-import { flatten } from '../../solutions/trees/FlattenBinaryTreeToLinkedList';
+import { flatten } from '../../../ejercicios/1.3-trees/1.3.21-flatten-binary-tree-to-linked-list/solution';
 import { arrayToTree, treeToArray } from '../../utils/treeHelpers';
 
 const run = (arr: Array<number | null>): Array<number | null> => {

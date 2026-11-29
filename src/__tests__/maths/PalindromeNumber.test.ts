@@ -1,4 +1,4 @@
-import { isPalindrome } from '../../solutions/maths/PalindromeNumber';
+import { isPalindrome } from '../../../ejercicios/1.9-maths/1.9.2-palindrome-number/solution';
 
 describe('9. Palindrome Number', () => {
   it('ejemplo 1', () => expect(isPalindrome(121)).toBe(true));

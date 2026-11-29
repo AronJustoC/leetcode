@@ -1,4 +1,4 @@
-import { canWinNim } from '../../solutions/maths/NimGame';
+import { canWinNim } from '../../../ejercicios/1.9-maths/1.9.28-nim-game/solution';
 
 describe('292. Nim Game', () => {
   it('ejemplo 1', () => expect(canWinNim(4)).toBe(false));

@@ -1,4 +1,4 @@
-import { isPalindrome } from '../../solutions/strings/ValidPalindrome';
+import { isPalindrome } from '../../../ejercicios/1.7-strings/1.7.2-valid-palindrome/solution';
 
 describe('125. Valid Palindrome', () => {
   it('Ejemplo 1', () => {

@@ -1,4 +1,4 @@
-import { merge } from '../../solutions/arrays/MergeSortedArray';
+import { merge } from '../../../ejercicios/1.6-arrays/1.6.20-merge-sorted-array/solution';
 
 function run(nums1: number[], m: number, nums2: number[], n: number): number[] {
   merge(nums1, m, nums2, n);

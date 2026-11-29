@@ -1,4 +1,4 @@
-import { fractionToDecimal } from '../../solutions/maths/FractionToRecurringDecimal';
+import { fractionToDecimal } from '../../../ejercicios/1.9-maths/1.9.6-fraction-to-recurring-decimal/solution';
 
 describe('166. Fraction to Recurring Decimal', () => {
   it('ejemplo 1', () => expect(fractionToDecimal(1, 2)).toBe('0.5'));

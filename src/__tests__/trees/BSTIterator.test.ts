@@ -1,4 +1,4 @@
-import { BSTIterator } from '../../solutions/trees/BSTIterator';
+import { BSTIterator } from '../../../ejercicios/1.3-trees/1.3.2-bst-iterator/solution';
 import { arrayToTree } from '../../utils/treeHelpers';
 
 describe('173. Binary Search Tree Iterator', () => {

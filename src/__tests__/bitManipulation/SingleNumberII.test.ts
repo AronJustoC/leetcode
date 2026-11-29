@@ -1,4 +1,4 @@
-import { singleNumber } from '../../solutions/bitManipulation/SingleNumberII';
+import { singleNumber } from '../../../ejercicios/1.8-bitManipulation/1.8.3-single-number-ii/solution';
 
 describe('137. Single Number II', () => {
   it('Ejemplo 1', () => {

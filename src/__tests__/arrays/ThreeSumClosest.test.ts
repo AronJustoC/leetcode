@@ -1,4 +1,4 @@
-import { threeSumClosest } from '../../solutions/arrays/ThreeSumClosest';
+import { threeSumClosest } from '../../../ejercicios/1.6-arrays/1.6.6-3sum-closest/solution';
 
 describe('16. 3Sum Closest', () => {
   it('ejemplo 1', () => expect(threeSumClosest([-1, 2, 1, -4], 1)).toBe(2));

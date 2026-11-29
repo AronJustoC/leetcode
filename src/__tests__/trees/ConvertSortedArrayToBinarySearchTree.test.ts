@@ -1,4 +1,4 @@
-import { sortedArrayToBST } from '../../solutions/trees/ConvertSortedArrayToBinarySearchTree';
+import { sortedArrayToBST } from '../../../ejercicios/1.3-trees/1.3.20-convert-sorted-array-to-binary-search-tree/solution';
 import { TreeNode } from '../../dataStructures/TreeNode';
 import { inorderValues } from '../../utils/treeHelpers';
 

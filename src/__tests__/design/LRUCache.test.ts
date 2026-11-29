@@ -1,4 +1,4 @@
-import { LRUCache } from '../../solutions/design/LRUCache';
+import { LRUCache } from '../../../ejercicios/1.11-design/1.11.1-lru-cache/solution';
 
 /** Ejecuta una secuencia de operaciones estilo LeetCode y devuelve las salidas. */
 function runOps(ops: string[], args: number[][]): (number | null)[] {

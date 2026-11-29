@@ -1,4 +1,4 @@
-import { convertToTitle } from '../../solutions/maths/ExcelSheetColumnTitle';
+import { convertToTitle } from '../../../ejercicios/1.9-maths/1.9.8-excel-sheet-column-title/solution';
 
 describe('168. Excel Sheet Column Title', () => {
   it('ejemplo 1', () => expect(convertToTitle(1)).toBe('A'));

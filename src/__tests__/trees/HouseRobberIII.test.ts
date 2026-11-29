@@ -1,4 +1,4 @@
-import { rob } from '../../solutions/trees/HouseRobberIII';
+import { rob } from '../../../ejercicios/1.3-trees/1.3.32-house-robber-iii/solution';
 import { arrayToTree } from '../../utils/treeHelpers';
 
 describe('337. House Robber III', () => {

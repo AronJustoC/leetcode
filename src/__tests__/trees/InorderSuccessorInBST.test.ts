@@ -1,4 +1,4 @@
-import { inorderSuccessor } from '../../solutions/trees/InorderSuccessorInBST';
+import { inorderSuccessor } from '../../../ejercicios/1.3-trees/1.3.33-inorder-successor-in-bst/solution';
 import { arrayToTree, findNode } from '../../utils/treeHelpers';
 
 const run = (arr: Array<number | null>, p: number): number | null => {

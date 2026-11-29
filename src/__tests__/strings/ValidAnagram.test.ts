@@ -1,4 +1,4 @@
-import { isAnagram } from '../../solutions/strings/ValidAnagram';
+import { isAnagram } from '../../../ejercicios/1.7-strings/1.7.1-valid-anagram/solution';
 
 describe('242. Valid Anagram', () => {
   it('Ejemplo 1', () => {

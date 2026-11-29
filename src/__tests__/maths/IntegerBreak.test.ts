@@ -1,4 +1,4 @@
-import { integerBreak } from '../../solutions/maths/IntegerBreak';
+import { integerBreak } from '../../../ejercicios/1.9-maths/1.9.18-integer-break/solution';
 
 describe('343. Integer Break', () => {
   it('ejemplo 1', () => expect(integerBreak(2)).toBe(1));

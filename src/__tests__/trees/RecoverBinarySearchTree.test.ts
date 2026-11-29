@@ -1,4 +1,4 @@
-import { recoverTree } from '../../solutions/trees/RecoverBinarySearchTree';
+import { recoverTree } from '../../../ejercicios/1.3-trees/1.3.24-recover-binary-search-tree/solution';
 import { arrayToTree, treeToArray } from '../../utils/treeHelpers';
 
 const run = (arr: Array<number | null>): Array<number | null> => {

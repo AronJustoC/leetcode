@@ -1,4 +1,4 @@
-import { levelOrder } from '../../solutions/trees/BinaryTreeLevelOrderTraversal';
+import { levelOrder } from '../../../ejercicios/1.3-trees/1.3.17-binary-tree-level-order-traversal/solution';
 import { arrayToTree } from '../../utils/treeHelpers';
 
 describe('102. Binary Tree Level Order Traversal', () => {

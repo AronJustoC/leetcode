@@ -1,4 +1,4 @@
-import { isIsomorphic } from '../../solutions/strings/IsomorphicStrings';
+import { isIsomorphic } from '../../../ejercicios/1.7-strings/1.7.5-isomorphic-strings/solution';
 
 describe('205. Isomorphic Strings', () => {
   it('Ejemplo 1', () => {

@@ -1,4 +1,4 @@
-import { threeSumSmaller } from '../../solutions/arrays/ThreeSumSmaller';
+import { threeSumSmaller } from '../../../ejercicios/1.6-arrays/1.6.5-3sum-smaller/solution';
 
 describe('259. 3Sum Smaller', () => {
   it('ejemplo 1', () => expect(threeSumSmaller([-2, 0, 1, 3], 2)).toBe(2));

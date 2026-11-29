@@ -1,4 +1,4 @@
-import { singleNumber } from '../../solutions/bitManipulation/SingleNumberIII';
+import { singleNumber } from '../../../ejercicios/1.8-bitManipulation/1.8.4-single-number-iii/solution';
 
 // El orden no importa: se normaliza ordenando.
 const sorted = (arr: number[]): number[] => [...arr].sort((a, b) => a - b);

@@ -1,4 +1,4 @@
-import { inorderTraversal } from '../../solutions/trees/BinaryTreeInorderTraversal';
+import { inorderTraversal } from '../../../ejercicios/1.3-trees/1.3.3-inorder-traversal/solution';
 import { arrayToTree } from '../../utils/treeHelpers';
 
 describe('94. Binary Tree Inorder Traversal', () => {

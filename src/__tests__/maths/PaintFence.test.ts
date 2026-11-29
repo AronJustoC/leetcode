@@ -1,4 +1,4 @@
-import { numWays } from '../../solutions/maths/PaintFence';
+import { numWays } from '../../../ejercicios/1.9-maths/1.9.26-paint-fence/solution';
 
 describe('276. Paint Fence', () => {
   it('ejemplo 1', () => expect(numWays(3, 2)).toBe(6));

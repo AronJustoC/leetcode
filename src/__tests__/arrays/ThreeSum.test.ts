@@ -1,4 +1,4 @@
-import { threeSum } from '../../solutions/arrays/ThreeSum';
+import { threeSum } from '../../../ejercicios/1.6-arrays/1.6.7-3sum/solution';
 
 function normalize(res: number[][]): string[] {
   return res.map((t) => [...t].sort((a, b) => a - b).join(',')).sort();

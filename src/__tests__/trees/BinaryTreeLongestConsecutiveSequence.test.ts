@@ -1,4 +1,4 @@
-import { longestConsecutive } from '../../solutions/trees/BinaryTreeLongestConsecutiveSequence';
+import { longestConsecutive } from '../../../ejercicios/1.3-trees/1.3.34-binary-tree-longest-consecutive-sequence/solution';
 import { arrayToTree } from '../../utils/treeHelpers';
 
 describe('298. Binary Tree Longest Consecutive Sequence', () => {

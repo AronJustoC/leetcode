@@ -1,4 +1,4 @@
-import { missingNumber } from '../../solutions/arrays/MissingNumber';
+import { missingNumber } from '../../../ejercicios/1.6-arrays/1.6.32-missing-number/solution';
 
 describe('268. Missing Number', () => {
   it('ejemplo 1', () => expect(missingNumber([3, 0, 1])).toBe(2));

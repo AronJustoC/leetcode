@@ -1,5 +1,5 @@
-import { twoSum } from './solutions/arrays/TwoSum';
-import { reverseList } from './solutions/linkedLists/ReverseLinkedList';
+import { twoSum } from '../ejercicios/1.6-arrays/1.6.8-two-sum/solution';
+import { reverseList } from '../ejercicios/1.2-linkedLists/1.2.2-reverse-linked-list/solution';
 import { LinkedList } from './dataStructures/LinkedList';
 
 console.log('🎯 LeetCode Solutions in TypeScript\n');

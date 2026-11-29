@@ -1,4 +1,4 @@
-import { mergeKLists } from '../../solutions/heaps/MergeKSortedLists';
+import { mergeKLists } from '../../../ejercicios/1.5-heaps/1.5.1-merge-k-sorted-linked-lists/solution';
 import { arrayToList, listToArray } from '../../utils/listHelpers';
 
 const run = (arrs: number[][]) => listToArray(mergeKLists(arrs.map(arrayToList)));

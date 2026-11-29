@@ -1,4 +1,4 @@
-import { removeElement } from '../../solutions/arrays/RemoveElement';
+import { removeElement } from '../../../ejercicios/1.6-arrays/1.6.18-remove-element/solution';
 
 function check(nums: number[], val: number, expected: number[]): void {
   const k = removeElement(nums, val);

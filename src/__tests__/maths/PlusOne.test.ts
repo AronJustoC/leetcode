@@ -1,4 +1,4 @@
-import { plusOne } from '../../solutions/maths/PlusOne';
+import { plusOne } from '../../../ejercicios/1.9-maths/1.9.12-plus-one-maths/solution';
 
 describe('66. Plus One', () => {
   it('ejemplo 1', () => expect(plusOne([1, 2, 3])).toEqual([1, 2, 4]));

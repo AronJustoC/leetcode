@@ -1,4 +1,4 @@
-import { canFinish } from '../../solutions/graphs/CourseSchedule';
+import { canFinish } from '../../../ejercicios/1.4-graphs/1.4.2-course-schedule/solution';
 
 describe('207. Course Schedule', () => {
   it('Ejemplo 1', () => {

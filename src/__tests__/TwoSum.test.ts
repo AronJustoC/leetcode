@@ -1,4 +1,4 @@
-import { twoSum, twoSumBruteForce } from '../solutions/arrays/TwoSum';
+import { twoSum, twoSumBruteForce } from '../../ejercicios/1.6-arrays/1.6.8-two-sum/solution';
 
 describe('TwoSum', () => {
   describe('twoSum (HashMap approach)', () => {

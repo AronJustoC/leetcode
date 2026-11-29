@@ -1,4 +1,4 @@
-import { containsNearbyDuplicate } from '../../solutions/arrays/ContainsDuplicateII';
+import { containsNearbyDuplicate } from '../../../ejercicios/1.6-arrays/1.6.13-contains-duplicate-ii/solution';
 
 describe('219. Contains Duplicate II', () => {
   it('ejemplo 1', () => expect(containsNearbyDuplicate([1, 2, 3, 1], 3)).toBe(true));

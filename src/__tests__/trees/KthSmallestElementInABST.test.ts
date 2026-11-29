@@ -1,4 +1,4 @@
-import { kthSmallest } from '../../solutions/trees/KthSmallestElementInABST';
+import { kthSmallest } from '../../../ejercicios/1.3-trees/1.3.27-kth-smallest-element-in-a-bst/solution';
 import { arrayToTree } from '../../utils/treeHelpers';
 
 describe('230. Kth Smallest Element in a BST', () => {

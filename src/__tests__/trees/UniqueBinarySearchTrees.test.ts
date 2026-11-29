@@ -1,4 +1,4 @@
-import { numTrees } from '../../solutions/trees/UniqueBinarySearchTrees';
+import { numTrees } from '../../../ejercicios/1.3-trees/1.3.13-unique-binary-search-trees/solution';
 
 describe('96. Unique Binary Search Trees', () => {
   it('ejemplo 1', () => {

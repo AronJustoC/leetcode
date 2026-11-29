@@ -1,4 +1,4 @@
-import { nthUglyNumber } from '../../solutions/maths/UglyNumberII';
+import { nthUglyNumber } from '../../../ejercicios/1.9-maths/1.9.22-ugly-number-ii/solution';
 
 describe('264. Ugly Number II', () => {
   it('ejemplo 1', () => expect(nthUglyNumber(10)).toBe(12));

@@ -1,4 +1,4 @@
-import { verifyPreorder } from '../../solutions/trees/VerifyPreorderSequenceInBinarySearchTree';
+import { verifyPreorder } from '../../../ejercicios/1.3-trees/1.3.35-verify-preorder-sequence-in-binary-search-tree/solution';
 
 describe('255. Verify Preorder Sequence in Binary Search Tree', () => {
   it('ejemplo 1', () => {

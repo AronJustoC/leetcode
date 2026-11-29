@@ -1,4 +1,4 @@
-import { preorderTraversal } from '../../solutions/trees/BinaryTreePreorderTraversal';
+import { preorderTraversal } from '../../../ejercicios/1.3-trees/1.3.1-preorder-traversal/solution';
 import { arrayToTree } from '../../utils/treeHelpers';
 
 describe('144. Binary Tree Preorder Traversal', () => {

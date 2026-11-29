@@ -1,4 +1,4 @@
-import { myPow } from '../../solutions/maths/PowXN';
+import { myPow } from '../../../ejercicios/1.9-maths/1.9.3-pow-x-n/solution';
 
 describe('50. Pow(x, n)', () => {
   it('ejemplo 1', () => expect(myPow(2.0, 10)).toBeCloseTo(1024.0, 5));

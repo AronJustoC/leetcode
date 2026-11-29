@@ -1,4 +1,4 @@
-import { trailingZeroes } from '../../solutions/maths/FactorialTrailingZeroes';
+import { trailingZeroes } from '../../../ejercicios/1.9-maths/1.9.9-factorial-trailing-zeroes/solution';
 
 describe('172. Factorial Trailing Zeroes', () => {
   it('ejemplo 1', () => expect(trailingZeroes(3)).toBe(0));

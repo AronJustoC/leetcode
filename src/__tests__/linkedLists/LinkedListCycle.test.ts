@@ -1,4 +1,4 @@
-import { hasCycle } from '../../solutions/linkedLists/LinkedListCycle';
+import { hasCycle } from '../../../ejercicios/1.2-linkedLists/1.2.1-linked-list-cycle/solution';
 import { createCycleList } from '../../utils/listHelpers';
 
 describe('141. Linked List Cycle', () => {

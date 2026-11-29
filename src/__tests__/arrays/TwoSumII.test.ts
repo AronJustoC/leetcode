@@ -1,4 +1,4 @@
-import { twoSum } from '../../solutions/arrays/TwoSumII';
+import { twoSum } from '../../../ejercicios/1.6-arrays/1.6.1-2-sum-ii-input-array-is-sorted/solution';
 
 describe('167. Two Sum II - Input Array Is Sorted', () => {
   it('ejemplo 1', () => expect(twoSum([2, 7, 11, 15], 9)).toEqual([1, 2]));

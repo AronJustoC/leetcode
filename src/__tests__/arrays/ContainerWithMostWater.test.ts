@@ -1,4 +1,4 @@
-import { maxArea } from '../../solutions/arrays/ContainerWithMostWater';
+import { maxArea } from '../../../ejercicios/1.6-arrays/1.6.23-container-with-most-water/solution';
 
 describe('11. Container With Most Water', () => {
   it('ejemplo 1', () => expect(maxArea([1, 8, 6, 2, 5, 4, 8, 3, 7])).toBe(49));

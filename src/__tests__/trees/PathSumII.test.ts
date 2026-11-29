@@ -1,4 +1,4 @@
-import { pathSum } from '../../solutions/trees/PathSumII';
+import { pathSum } from '../../../ejercicios/1.3-trees/1.3.25-path-sum-ii/solution';
 import { arrayToTree } from '../../utils/treeHelpers';
 
 const norm = (paths: number[][]): string[] => paths.map((p) => p.join(',')).sort();

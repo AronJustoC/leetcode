@@ -1,4 +1,4 @@
-import { countComponents } from '../../solutions/graphs/NumberOfConnectedComponents';
+import { countComponents } from '../../../ejercicios/1.4-graphs/1.4.1-number-of-connected-components-in-an-undirected-graph/solution';
 
 describe('323. Number of Connected Components in an Undirected Graph', () => {
   it('Ejemplo 1', () => {

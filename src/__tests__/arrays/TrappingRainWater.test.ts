@@ -1,4 +1,4 @@
-import { trap } from '../../solutions/arrays/TrappingRainWater';
+import { trap } from '../../../ejercicios/1.6-arrays/1.6.25-trapping-rain-water/solution';
 
 describe('42. Trapping Rain Water', () => {
   it('ejemplo 1', () => expect(trap([0, 1, 0, 2, 1, 0, 1, 3, 2, 1, 2, 1])).toBe(6));

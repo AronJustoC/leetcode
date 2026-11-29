@@ -1,4 +1,4 @@
-import { invertTree } from '../../solutions/trees/InvertBinaryTree';
+import { invertTree } from '../../../ejercicios/1.3-trees/1.3.9-invert-binary-tree/solution';
 import { arrayToTree, treeToArray } from '../../utils/treeHelpers';
 
 describe('226. Invert Binary Tree', () => {

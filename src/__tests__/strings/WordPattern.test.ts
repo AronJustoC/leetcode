@@ -1,4 +1,4 @@
-import { wordPattern } from '../../solutions/strings/WordPattern';
+import { wordPattern } from '../../../ejercicios/1.7-strings/1.7.3-word-pattern/solution';
 
 describe('290. Word Pattern', () => {
   it('Ejemplo 1', () => {

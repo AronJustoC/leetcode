@@ -1,4 +1,4 @@
-import { majorityElement } from '../../solutions/arrays/MajorityElement';
+import { majorityElement } from '../../../ejercicios/1.6-arrays/1.6.14-majority-element/solution';
 
 describe('169. Majority Element', () => {
   it('ejemplo 1', () => expect(majorityElement([3, 2, 3])).toBe(3));

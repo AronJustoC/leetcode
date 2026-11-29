@@ -1,4 +1,4 @@
-import { removeNthFromEnd } from '../../solutions/linkedLists/RemoveNthNodeFromEndOfList';
+import { removeNthFromEnd } from '../../../ejercicios/1.2-linkedLists/1.2.12-remove-nth-node-from-end-of-list/solution';
 import { arrayToList, listToArray } from '../../utils/listHelpers';
 
 const run = (a: number[], n: number) => listToArray(removeNthFromEnd(arrayToList(a), n));

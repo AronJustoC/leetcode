@@ -1,4 +1,4 @@
-import { isSelfCrossing } from '../../solutions/maths/SelfCrossing';
+import { isSelfCrossing } from '../../../ejercicios/1.9-maths/1.9.25-self-crossing/solution';
 
 describe('335. Self Crossing', () => {
   it('ejemplo 1', () => expect(isSelfCrossing([2, 1, 1, 2])).toBe(true));

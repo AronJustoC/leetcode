@@ -1,4 +1,4 @@
-import { subsets } from '../../solutions/maths/Subsets';
+import { subsets } from '../../../ejercicios/1.9-maths/1.9.4-subsets/solution';
 
 const normalize = (res: number[][]): string[] =>
   res.map((s) => [...s].sort((a, b) => a - b).join(',')).sort();

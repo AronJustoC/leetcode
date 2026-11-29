@@ -1,4 +1,4 @@
-import { swapPairs } from '../../solutions/linkedLists/SwapNodesInPairs';
+import { swapPairs } from '../../../ejercicios/1.2-linkedLists/1.2.11-swap-nodes-in-pairs/solution';
 import { arrayToList, getNodeAt, listToArray } from '../../utils/listHelpers';
 
 const run = (a: number[]) => listToArray(swapPairs(arrayToList(a)));

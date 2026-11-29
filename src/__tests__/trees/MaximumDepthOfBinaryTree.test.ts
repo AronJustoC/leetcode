@@ -1,4 +1,4 @@
-import { maxDepth } from '../../solutions/trees/MaximumDepthOfBinaryTree';
+import { maxDepth } from '../../../ejercicios/1.3-trees/1.3.8-maximum-depth-of-binary-tree/solution';
 import { arrayToTree } from '../../utils/treeHelpers';
 
 describe('104. Maximum Depth of Binary Tree', () => {

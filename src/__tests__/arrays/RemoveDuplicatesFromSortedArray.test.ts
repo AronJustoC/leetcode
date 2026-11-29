@@ -1,4 +1,4 @@
-import { removeDuplicates } from '../../solutions/arrays/RemoveDuplicatesFromSortedArray';
+import { removeDuplicates } from '../../../ejercicios/1.6-arrays/1.6.15-remove-duplicates-from-sorted-array/solution';
 
 function check(nums: number[], expected: number[]): void {
   const k = removeDuplicates(nums);

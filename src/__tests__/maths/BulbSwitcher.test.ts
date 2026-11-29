@@ -1,4 +1,4 @@
-import { bulbSwitch } from '../../solutions/maths/BulbSwitcher';
+import { bulbSwitch } from '../../../ejercicios/1.9-maths/1.9.27-bulb-switcher/solution';
 
 describe('319. Bulb Switcher', () => {
   it('ejemplo 1', () => expect(bulbSwitch(3)).toBe(1));

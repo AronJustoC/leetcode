@@ -1,4 +1,4 @@
-import { generateTrees } from '../../solutions/trees/UniqueBinarySearchTreesII';
+import { generateTrees } from '../../../ejercicios/1.3-trees/1.3.14-unique-binary-search-trees-ii/solution';
 import { treeToArray } from '../../utils/treeHelpers';
 
 const normalize = (n: number): string[] =>

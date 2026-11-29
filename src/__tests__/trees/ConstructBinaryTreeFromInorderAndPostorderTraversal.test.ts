@@ -1,4 +1,4 @@
-import { buildTree } from '../../solutions/trees/ConstructBinaryTreeFromInorderAndPostorderTraversal';
+import { buildTree } from '../../../ejercicios/1.3-trees/1.3.28-construct-binary-tree-from-inorder-and-postorder-traversal/solution';
 import { treeToArray } from '../../utils/treeHelpers';
 
 describe('106. Construct Binary Tree from Inorder and Postorder Traversal', () => {

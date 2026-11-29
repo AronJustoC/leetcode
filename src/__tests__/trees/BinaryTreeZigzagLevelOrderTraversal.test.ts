@@ -1,4 +1,4 @@
-import { zigzagLevelOrder } from '../../solutions/trees/BinaryTreeZigzagLevelOrderTraversal';
+import { zigzagLevelOrder } from '../../../ejercicios/1.3-trees/1.3.31-binary-tree-zigzag-level-order-traversal/solution';
 import { arrayToTree } from '../../utils/treeHelpers';
 
 describe('103. Binary Tree Zigzag Level Order Traversal', () => {

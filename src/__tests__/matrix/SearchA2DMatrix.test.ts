@@ -1,4 +1,4 @@
-import { searchMatrix } from '../../solutions/matrix/SearchA2DMatrix';
+import { searchMatrix } from '../../../ejercicios/1.10-matrix/1.10.3-search-a-2d-matrix/solution';
 
 const M = [[1, 3, 5, 7], [10, 11, 16, 20], [23, 30, 34, 60]];
 

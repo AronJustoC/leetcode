@@ -1,4 +1,4 @@
-import { hasPathSum } from '../../solutions/trees/PathSum';
+import { hasPathSum } from '../../../ejercicios/1.3-trees/1.3.15-path-sum/solution';
 import { arrayToTree } from '../../utils/treeHelpers';
 
 describe('112. Path Sum', () => {

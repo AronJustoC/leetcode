@@ -1,4 +1,4 @@
-import { TwoSum } from '../../solutions/arrays/TwoSumIII';
+import { TwoSum } from '../../../ejercicios/1.6-arrays/1.6.2-2-sum-iii-data-structure-design/solution';
 
 describe('170. Two Sum III - Data structure design', () => {
   it('ejemplo 1', () => {

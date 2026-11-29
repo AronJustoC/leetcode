@@ -1,4 +1,4 @@
-import { productExceptSelf } from '../../solutions/arrays/ProductOfArrayExceptSelf';
+import { productExceptSelf } from '../../../ejercicios/1.6-arrays/1.6.24-product-of-array-except-self/solution';
 
 // Normaliza -0 a 0 para comparar
 const norm = (a: number[]) => a.map((x) => (x === 0 ? 0 : x));

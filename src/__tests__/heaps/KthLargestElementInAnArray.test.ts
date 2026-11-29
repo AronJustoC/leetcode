@@ -1,4 +1,4 @@
-import { findKthLargest } from '../../solutions/heaps/KthLargestElementInAnArray';
+import { findKthLargest } from '../../../ejercicios/1.5-heaps/1.5.2-kth-largest-element-in-an-array/solution';
 
 describe('215. Kth Largest Element in an Array', () => {
   it('Ejemplo 1', () => expect(findKthLargest([3, 2, 1, 5, 6, 4], 2)).toBe(5));

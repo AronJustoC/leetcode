@@ -1,4 +1,4 @@
-import { rotate } from '../../solutions/arrays/RotateArray';
+import { rotate } from '../../../ejercicios/1.6-arrays/1.6.4-rotate-array/solution';
 
 function run(nums: number[], k: number): number[] {
   rotate(nums, k);

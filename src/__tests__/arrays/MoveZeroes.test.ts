@@ -1,4 +1,4 @@
-import { moveZeroes } from '../../solutions/arrays/MoveZeroes';
+import { moveZeroes } from '../../../ejercicios/1.6-arrays/1.6.12-move-zeroes/solution';
 
 function run(nums: number[]): number[] {
   moveZeroes(nums);

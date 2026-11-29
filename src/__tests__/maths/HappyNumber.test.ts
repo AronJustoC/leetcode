@@ -1,4 +1,4 @@
-import { isHappy } from '../../solutions/maths/HappyNumber';
+import { isHappy } from '../../../ejercicios/1.9-maths/1.9.10-happy-number/solution';
 
 describe('202. Happy Number', () => {
   it('ejemplo 1', () => expect(isHappy(19)).toBe(true));

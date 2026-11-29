@@ -1,4 +1,4 @@
-import { isPalindrome } from '../../solutions/linkedLists/PalindromeLinkedList';
+import { isPalindrome } from '../../../ejercicios/1.2-linkedLists/1.2.7-palindrome-linked-list/solution';
 import { arrayToList } from '../../utils/listHelpers';
 
 describe('234. Palindrome Linked List', () => {

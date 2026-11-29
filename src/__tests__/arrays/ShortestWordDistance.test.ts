@@ -1,4 +1,4 @@
-import { shortestDistance } from '../../solutions/arrays/ShortestWordDistance';
+import { shortestDistance } from '../../../ejercicios/1.6-arrays/1.6.11-shortest-word-distance/solution';
 
 describe('243. Shortest Word Distance', () => {
   const dict = ['practice', 'makes', 'perfect', 'coding', 'makes'];

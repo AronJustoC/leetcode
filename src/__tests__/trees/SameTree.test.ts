@@ -1,4 +1,4 @@
-import { isSameTree } from '../../solutions/trees/SameTree';
+import { isSameTree } from '../../../ejercicios/1.3-trees/1.3.10-same-tree/solution';
 import { arrayToTree } from '../../utils/treeHelpers';
 
 describe('100. Same Tree', () => {

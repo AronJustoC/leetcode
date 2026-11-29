@@ -1,4 +1,4 @@
-import { isPowerOfThree } from '../../solutions/maths/PowerOfThree';
+import { isPowerOfThree } from '../../../ejercicios/1.9-maths/1.9.17-power-of-three/solution';
 
 describe('326. Power of Three', () => {
   it('ejemplo 1', () => expect(isPowerOfThree(27)).toBe(true));

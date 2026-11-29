@@ -1,4 +1,4 @@
-import { maxPathSum } from '../../solutions/trees/BinaryTreeMaximumPathSum';
+import { maxPathSum } from '../../../ejercicios/1.3-trees/1.3.16-binary-tree-maximum-path-sum/solution';
 import { arrayToTree } from '../../utils/treeHelpers';
 
 describe('124. Binary Tree Maximum Path Sum', () => {

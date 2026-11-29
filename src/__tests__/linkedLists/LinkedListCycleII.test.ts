@@ -1,4 +1,4 @@
-import { detectCycle } from '../../solutions/linkedLists/LinkedListCycleII';
+import { detectCycle } from '../../../ejercicios/1.2-linkedLists/1.2.6-linked-list-cycle-ii/solution';
 import { createCycleList, getNodeAt } from '../../utils/listHelpers';
 
 function check(arr: number[], pos: number) {
