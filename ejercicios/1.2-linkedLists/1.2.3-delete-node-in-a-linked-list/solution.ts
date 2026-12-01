@@ -48,7 +48,6 @@ import { ListNode } from '../../../src/dataStructures/LinkedList';
  *   - El nodo a eliminar está en la lista y no es el nodo cola.
  */
 export function deleteNode(node: ListNode | null): void {
-  void node;
-  // TODO: escribe tu solución aquí
-  throw new Error('Not implemented');
+  node!.val = node!.next!.val;
+  node!.next = node!.next!.next;
 }
