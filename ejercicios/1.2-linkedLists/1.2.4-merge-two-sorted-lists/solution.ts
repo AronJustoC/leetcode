@@ -8,7 +8,7 @@
 //     this.next = next;
 //   }
 // }
-import { ListNode } from '../../../src/dataStructures/LinkedList';
+import { ListNode } from "../../../src/dataStructures/LinkedList";
 
 /**
  * 21. Merge Two Sorted Lists
@@ -39,9 +39,23 @@ import { ListNode } from '../../../src/dataStructures/LinkedList';
  *   - -100 <= Node.val <= 100
  *   - Tanto list1 como list2 están ordenadas en orden no decreciente.
  */
-export function mergeTwoLists(list1: ListNode | null, list2: ListNode | null): ListNode | null {
-  void list1;
-  void list2;
-  // TODO: escribe tu solución aquí
-  throw new Error('Not implemented');
+export function mergeTwoLists(
+  list1: ListNode | null,
+  list2: ListNode | null,
+): ListNode | null {
+  const dummy = new ListNode();
+  let tail = dummy;
+  while (list1 && list2) {
+    if (list1.val <= list2.val) {
+      tail.next = list1;
+      tail = list1;
+      list1 = list1.next;
+    } else {
+      tail.next = list2;
+      tail = list2;
+      list2 = list2.next;
+    }
+  }
+  tail.next = list1 ?? list2;
+  return dummy.next;
 }
